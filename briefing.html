@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Informações para o site</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<!--
+  FORMULÁRIO DE INFORMAÇÕES DO SITE (briefing)
+  - Edite o bloco CLIENTE lá embaixo para cada cliente (nome, cores, dados que já estão na prévia).
+  - Coloque o seu WhatsApp em WA_RODRIGO (só números, com 55 e DDD).
+  - Publique junto da prévia (ex.: previa-spazio-giovanini.vercel.app/briefing.html).
+  As respostas ficam salvas no navegador de quem preenche e são enviadas para o seu WhatsApp
+  no final. Fotos e logo vão direto pelo WhatsApp (o formulário lembra disso).
+-->
+<style>
+:root{
+  --bg:#FFFFFF; --soft:#F8F4F6; --soft2:#F1E8EC; --ink:#22161D; --text:#57494F; --muted:#94858C;
+  --g:#8E4A6B; --g2:#B0688A; --gl:#F5E9EF; --dark:#2A1622; --line:rgba(34,22,29,.10);
+  --sans:"Instrument Sans",system-ui,-apple-system,sans-serif; --serif:"Instrument Serif",Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--soft);color:var(--text);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:28px 18px 120px}
+header{margin-bottom:22px}
+.brand{font-family:var(--serif);font-size:26px;color:var(--ink);line-height:1}
+.brand small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+h1{font-size:34px;font-weight:400;letter-spacing:-.03em;line-height:1.1;color:var(--ink);margin:22px 0 8px}
+h1 em{font-family:var(--serif);font-style:italic;color:var(--g)}
+.intro{font-size:16.5px}
+.prog{position:sticky;top:0;z-index:5;background:var(--soft);padding:10px 0 8px;margin-bottom:6px}
+.bar{height:6px;border-radius:9px;background:var(--soft2);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--g2),var(--g));transition:width .3s}
+.prog small{display:block;margin-top:5px;font-size:12.5px;color:var(--muted)}
+section{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;margin-top:16px}
+section h2{font-size:20px;font-weight:500;color:var(--ink);letter-spacing:-.02em;display:flex;gap:10px;align-items:center}
+section h2 b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:9px;background:var(--gl);color:var(--g);font-size:13.5px;font-weight:600}
+section > p{font-size:14.5px;color:var(--muted);margin:4px 0 6px}
+.f{margin-top:16px}
+.f label{display:block;font-weight:500;color:var(--ink);font-size:15px;margin-bottom:6px}
+.f label span{font-weight:400;color:var(--muted);font-size:13.5px}
+.f .hint{font-size:13px;color:var(--muted);margin-top:4px}
+input[type=text],input[type=tel],input[type=email],textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:11px 13px;font:inherit;font-size:15.5px;color:var(--ink);background:#fff}
+input:focus,textarea:focus{outline:2px solid var(--gl);border-color:var(--g2)}
+textarea{min-height:92px;resize:vertical}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:400;font-size:14.5px;cursor:pointer;margin:0;background:#fff}
+.opts input{accent-color:var(--g)}
+.opts label:has(input:checked){background:var(--gl);border-color:var(--g2);color:var(--ink)}
+.treat{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:10px}
+.treat .top{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.treat .top label{display:flex;gap:10px;align-items:center;font-weight:500;color:var(--ink);margin:0;cursor:pointer}
+.treat .top input{accent-color:var(--g);width:18px;height:18px}
+.treat textarea{min-height:64px;margin-top:10px}
+.treat.off textarea{display:none}
+.treat.off .top label{color:var(--muted);text-decoration:line-through}
+.check{list-style:none;display:grid;gap:8px;margin-top:10px}
+.check li{display:flex;gap:10px;align-items:flex-start;color:var(--ink);font-size:15px}
+.check input{accent-color:var(--g);width:18px;height:18px;margin-top:2px}
+.end{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:12px 18px;z-index:10}
+.end .in{max-width:760px;margin:0 auto;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--g);color:#fff;border:0;border-radius:13px;padding:13px 20px;font:inherit;font-size:15.5px;font-weight:500;cursor:pointer}
+.btn.o{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.saved{font-size:13px;color:var(--muted);margin-left:auto}
+.toast{position:fixed;left:50%;bottom:86px;transform:translateX(-50%);background:var(--dark);color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:20;max-width:90vw;text-align:center}
+.toast.on{opacity:1}
+@media (max-width:560px){h1{font-size:28px}.saved{width:100%;margin:0}.end .btn{flex:1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand" id="brand"></div>
+    <h1>Vamos deixar o site <em>com a cara de vocês.</em></h1>
+    <p class="intro">Já preenchi o que estava na prévia: é só confirmar ou corrigir. Leva uns 10 minutos, e o que você escrever fica salvo neste celular ou computador, então dá para continuar depois. No final, um botão manda tudo para o meu WhatsApp.</p>
+  </header>
+
+  <div class="prog"><div class="bar"><i id="barra"></i></div><small id="progtxt">0 de 0 respondidas</small></div>
+
+  <form id="form" autocomplete="on" onsubmit="return false">
+
+    <section>
+      <h2><b>1</b>Dados do site</h2>
+      <div class="f"><label for="nome">Nome do espaço, como deve aparecer no site</label><input type="text" id="nome" name="Nome no site"></div>
+      <div class="f"><label for="resp">Nome e formação da responsável técnica</label><input type="text" id="resp" name="Responsável técnica"></div>
+      <div class="f"><label for="registro">Registro profissional <span>(ex.: CRBM-1 12345). Aparece no rodapé</span></label><input type="text" id="registro" name="Registro profissional"></div>
+      <div class="f"><label for="wa">WhatsApp que recebe os agendamentos</label><input type="tel" id="wa" name="WhatsApp de agendamento"></div>
+      <div class="f"><label for="insta">Instagram</label><input type="text" id="insta" name="Instagram" placeholder="@"></div>
+      <div class="f"><label for="end">Endereço completo</label><input type="text" id="end" name="Endereço"></div>
+      <div class="f"><label for="ref">Ponto de referência ou estacionamento <span>(opcional)</span></label><input type="text" id="ref" name="Referência e estacionamento"></div>
+      <div class="f"><label for="horario">Dias e horários de atendimento</label><input type="text" id="horario" name="Horários" placeholder="Ex.: seg a sex, 9h às 19h; sáb, 9h às 13h"></div>
+      <div class="f"><label>Domínio do site</label>
+        <div class="opts">
+          <label><input type="radio" name="Domínio" value="Usar o sugerido"> Pode ser <span id="dom1"></span></label>
+          <label><input type="radio" name="Domínio" value="Já temos um domínio"> Já temos um domínio</label>
+          <label><input type="radio" name="Domínio" value="Quero outro nome"> Quero outro nome</label>
+        </div>
+        <input type="text" name="Domínio (qual)" placeholder="Se for outro, escreva qual" style="margin-top:8px">
+      </div>
+    </section>
+
+    <section>
+      <h2><b>2</b>Tratamentos</h2>
+      <p>Desmarque o que não fazem mais. Em cada um, escreva em uma ou duas frases para quem é e como funciona (pode ser do jeito que vocês explicam no dia a dia).</p>
+      <div id="treats"></div>
+      <div class="f"><label for="novos">Algum tratamento que não está na lista? <span>(um por linha)</span></label><textarea id="novos" name="Tratamentos novos"></textarea></div>
+      <div class="f"><label for="destaque">Qual tratamento vocês mais querem vender no site?</label><input type="text" id="destaque" name="Tratamento em destaque"></div>
+    </section>
+
+    <section>
+      <h2><b>3</b>Sobre a Dra.</h2>
+      <div class="f"><label for="formacao">Formação e especializações</label><textarea id="formacao" name="Formação e especializações" placeholder="Graduação, pós, cursos que valem citar"></textarea></div>
+      <div class="f"><label for="anos">Há quantos anos atende?</label><input type="text" id="anos" name="Anos de experiência"></div>
+      <div class="f"><label for="historia">Um pouco da história ou do jeito de trabalhar <span>(o que vocês gostariam que a paciente soubesse)</span></label><textarea id="historia" name="História e jeito de trabalhar"></textarea></div>
+    </section>
+
+    <section>
+      <h2><b>4</b>O que as pacientes perguntam</h2>
+      <p>Essas perguntas viram a seção "Antes de agendar". Pode responder do jeito que responderiam no WhatsApp.</p>
+      <div class="f"><label for="faq">As perguntas que mais chegam, com a resposta de vocês</label><textarea id="faq" name="Dúvidas frequentes" style="min-height:140px" placeholder="Ex.: Precisa de avaliação antes? Sim, a primeira consulta é uma avaliação de 30 minutos...&#10;Aceita cartão? ..."></textarea></div>
+      <div class="f"><label>Formas de pagamento aceitas</label>
+        <div class="opts" id="pagto">
+          <label><input type="checkbox" name="Pagamento" value="Pix"> Pix</label>
+          <label><input type="checkbox" name="Pagamento" value="Cartão de crédito"> Crédito</label>
+          <label><input type="checkbox" name="Pagamento" value="Cartão de débito"> Débito</label>
+          <label><input type="checkbox" name="Pagamento" value="Parcelamento"> Parcelamento</label>
+          <label><input type="checkbox" name="Pagamento" value="Dinheiro"> Dinheiro</label>
+        </div>
+      </div>
+      <div class="f"><label>Podemos mostrar no site as avaliações públicas do Google de vocês?</label>
+        <div class="opts">
+          <label><input type="radio" name="Avaliações do Google no site" value="Sim"> Sim</label>
+          <label><input type="radio" name="Avaliações do Google no site" value="Prefiro escolher quais"> Prefiro escolher quais</label>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><b>5</b>Visual e ajustes</h2>
+      <div class="f"><label>Cores do site</label>
+        <div class="opts">
+          <label><input type="radio" name="Cores" value="Manter as da prévia"> Manter as da prévia</label>
+          <label><input type="radio" name="Cores" value="Usar as cores da nossa logo"> Usar as cores da nossa logo</label>
+        </div>
+      </div>
+      <div class="f"><label for="ajustes">Algo que querem mudar na prévia? <span>(textos, ordem, o que tirar ou incluir)</span></label><textarea id="ajustes" name="Ajustes na prévia"></textarea></div>
+      <div class="f"><label>Material que vocês vão mandar pelo WhatsApp</label>
+        <ul class="check">
+          <li><input type="checkbox" name="Material" value="Logo" id="m1"><label for="m1" style="font-weight:400;margin:0">Logo (de preferência em PNG com fundo transparente)</label></li>
+          <li><input type="checkbox" name="Material" value="Fotos do espaço" id="m2"><label for="m2" style="font-weight:400;margin:0">2 a 4 fotos do espaço (recepção, sala de atendimento)</label></li>
+          <li><input type="checkbox" name="Material" value="Fotos da Dra." id="m3"><label for="m3" style="font-weight:400;margin:0">1 ou 2 fotos da Dra. (de preferência atendendo ou no espaço)</label></li>
+        </ul>
+        <p class="hint">Marque o que já mandaram ou vão mandar. Fotos do celular servem, só precisam estar bem iluminadas. Por regra dos conselhos profissionais, não usamos fotos de antes e depois.</p>
+      </div>
+      <div class="f"><label for="obs">Mais alguma coisa? <span>(opcional)</span></label><textarea id="obs" name="Observações"></textarea></div>
+    </section>
+  </form>
+</div>
+
+<div class="end"><div class="in">
+  <button class="btn" id="enviar" type="button">Enviar pelo WhatsApp</button>
+  <button class="btn o" id="copiar" type="button">Copiar respostas</button>
+  <span class="saved" id="saved">Rascunho salvo automaticamente</span>
+</div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+// ===== Configure aqui =====
+const WA_RODRIGO = "5521968217337";   // seu WhatsApp, só números: 55 + DDD + número
+const CLIENTE = {
+  id: "spazio-giovanini",
+  nome: "Spazio Giovanini",
+  sub: "Estética Facial · Corporal",
+  dominio: "spaziogiovanini.com.br",
+  pal: { g:"#8E4A6B", g2:"#B0688A", gl:"#F5E9EF", dark:"#2A1622", soft:"#F8F4F6", soft2:"#F1E8EC", ink:"#22161D" },
+  prefill: {
+    "Nome no site": "Spazio Giovanini",
+    "Responsável técnica": "Dra. Cristina Giovanini, biomédica esteta",
+    "WhatsApp de agendamento": "(21) 97043-7215",
+    "Endereço": "Av. das Américas, 18.000, Bloco B, sala 408, One Offices, Recreio dos Bandeirantes",
+  },
+  tratamentos: ["Limpeza de pele", "Estética facial", "Estética corporal", "Micropigmentação", "Depilação a laser", "Remoção de tatuagem"],
+};
+// ==========================
+
+const $ = (s) => document.querySelector(s);
+const KEY = "briefing." + CLIENTE.id;
+for (const [k, v] of Object.entries(CLIENTE.pal)) document.documentElement.style.setProperty("--" + k, v);
+$("#brand").innerHTML = "";
+$("#brand").append(CLIENTE.nome);
+const sm = document.createElement("small"); sm.textContent = CLIENTE.sub; $("#brand").append(sm);
+$("#dom1").textContent = CLIENTE.dominio;
+document.title = "Informações para o site · " + CLIENTE.nome;
+
+// tratamentos
+const tw = $("#treats");
+CLIENTE.tratamentos.forEach((t, i) => {
+  const d = document.createElement("div"); d.className = "treat";
+  d.innerHTML = `<div class="top"><label><input type="checkbox" checked data-t="${i}"><span></span></label></div>
+    <textarea placeholder="Para quem é e como funciona"></textarea>`;
+  d.querySelector("span").textContent = t;
+  const cb = d.querySelector("input"), ta = d.querySelector("textarea");
+  cb.name = "Fazemos: " + t; ta.name = "Sobre: " + t;
+  cb.addEventListener("change", () => d.classList.toggle("off", !cb.checked));
+  tw.append(d);
+});
+
+// salvar e restaurar
+const form = $("#form");
+form.querySelector('input[value="Usar o sugerido"]').value = "Usar " + CLIENTE.dominio;
+const campos = () => [...form.querySelectorAll("input[name],textarea[name]")];
+function salvar() {
+  const data = {};
+  for (const el of campos()) {
+    if (el.type === "radio") { if (el.checked) data[el.name] = el.value; }
+    else if (el.type === "checkbox") { (data[el.name + "[]"] ||= []); if (el.checked) data[el.name + "[]"].push(el.value); }
+    else data[el.name] = el.value;
+  }
+  try { localStorage.setItem(KEY, JSON.stringify(data)); } catch {}
+  progresso();
+}
+function restaurar() {
+  let data = null;
+  try { data = JSON.parse(localStorage.getItem(KEY) || "null"); } catch {}
+  for (const el of campos()) {
+    if (!data) { if (CLIENTE.prefill[el.name] && el.type !== "radio" && el.type !== "checkbox") el.value = CLIENTE.prefill[el.name]; continue; }
+    if (el.type === "radio") el.checked = data[el.name] === el.value;
+    else if (el.type === "checkbox") { const arr = data[el.name + "[]"]; if (arr) el.checked = arr.includes(el.value); }
+    else if (data[el.name] !== undefined) el.value = data[el.name];
+  }
+  tw.querySelectorAll(".treat").forEach((d) => d.classList.toggle("off", !d.querySelector("input").checked));
+}
+
+// perguntas principais para a barra de progresso
+const PRINCIPAIS = ["Nome no site", "Responsável técnica", "Registro profissional", "WhatsApp de agendamento", "Instagram", "Endereço", "Horários", "Domínio", "Tratamento em destaque", "Formação e especializações", "Anos de experiência", "História e jeito de trabalhar", "Dúvidas frequentes", "Pagamento", "Avaliações do Google no site", "Cores"];
+function respondida(n) {
+  const els = form.querySelectorAll(`[name="${n}"]`);
+  return [...els].some((el) => (el.type === "radio" || el.type === "checkbox") ? el.checked : el.value.trim() !== "");
+}
+function progresso() {
+  const ok = PRINCIPAIS.filter(respondida).length;
+  $("#barra").style.width = Math.round(ok / PRINCIPAIS.length * 100) + "%";
+  $("#progtxt").textContent = `${ok} de ${PRINCIPAIS.length} perguntas principais respondidas`;
+}
+
+// montar a mensagem
+function mensagem() {
+  const linhas = [`*Informações para o site: ${CLIENTE.nome}*`];
+  const secoes = form.querySelectorAll("section");
+  secoes.forEach((sec) => {
+    const titulo = sec.querySelector("h2").textContent.replace(/^\d+/, "").trim();
+    const bloco = [];
+    const vistos = new Set();
+    for (const el of sec.querySelectorAll("input[name],textarea[name]")) {
+      const n = el.name;
+      if (vistos.has(n)) continue; vistos.add(n);
+      if (n.startsWith("Fazemos: ")) {
+        const t = n.slice(9), cb = el, ta = form.querySelector(`[name="Sobre: ${CSS.escape(t)}"]`);
+        bloco.push(cb.checked ? `• ${t}${ta.value.trim() ? ": " + ta.value.trim() : ""}` : `• ${t}: NÃO fazemos mais`);
+        vistos.add("Sobre: " + t); continue;
+      }
+      let v;
+      if (el.type === "radio") v = (form.querySelector(`[name="${CSS.escape(n)}"]:checked`) || {}).value || "";
+      else if (el.type === "checkbox") v = [...form.querySelectorAll(`[name="${CSS.escape(n)}"]:checked`)].map((x) => x.value).join(", ");
+      else v = el.value.trim();
+      if (v) bloco.push(`*${n}:* ${v}`);
+    }
+    if (bloco.length) linhas.push("", `_${titulo}_`, ...bloco);
+  });
+  return linhas.join("\n");
+}
+function toast(t) { const el = $("#toast"); el.textContent = t; el.classList.add("on"); setTimeout(() => el.classList.remove("on"), 3200); }
+
+$("#copiar").onclick = async () => {
+  try { await navigator.clipboard.writeText(mensagem()); toast("Respostas copiadas. É só colar na nossa conversa do WhatsApp."); }
+  catch { toast("Não consegui copiar. Tente o botão Enviar pelo WhatsApp."); }
+};
+$("#enviar").onclick = () => {
+  const faltam = PRINCIPAIS.length - PRINCIPAIS.filter(respondida).length;
+  if (faltam && !confirm(`Ainda faltam ${faltam} perguntas principais. Quer enviar assim mesmo? Dá para mandar o resto depois.`)) return;
+  const txt = mensagem();
+  if (!/^55\d{10,11}$/.test(WA_RODRIGO)) { $("#copiar").click(); return; }
+  if (txt.length > 3500) { $("#copiar").click(); toast("As respostas são longas: copiei para você colar no WhatsApp, que vai abrir agora."); setTimeout(() => window.open("https://wa.me/" + WA_RODRIGO, "_blank"), 1200); return; }
+  window.open("https://wa.me/" + WA_RODRIGO + "?text=" + encodeURIComponent(txt), "_blank");
+};
+
+restaurar(); progresso();
+form.addEventListener("input", salvar);
+form.addEventListener("change", salvar);
+</script>
+</body>
+</html>

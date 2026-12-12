@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Spazio Giovanini | Limpeza de pele e estética no Recreio dos Bandeirantes</title>
+<meta name="description" content="Limpeza de pele e estética facial e corporal no Recreio dos Bandeirantes com a Dra. Cristina Giovanini, biomédica esteta. Nota 5,0 no Google com 174 avaliações.">
+<meta property="og:title" content="Spazio Giovanini · Estética facial e corporal no Recreio">
+<meta property="og:description" content="Limpeza de pele com avaliação individual e cada etapa explicada antes de começar.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238E4A6B'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='600' fill='white' text-anchor='middle'%3ESG%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/*
+  Direção: "um ritmo mais lento". Página clara, tipografia grande em Manrope,
+  muito espaço em branco e motion que desacelera, como a sessão no Spazio.
+  Foco do hero: o quiz "Por onde começar", que leva a cliente ao WhatsApp.
+  Skills: landing-page-design (estrutura e sistema visual), build-awwwards-quality-sites
+  (direção, GSAP + Lenis), emil-design-eng (estados e curvas).
+  Ícones: Solar (Iconify, licença CC BY 4.0). Animação: GSAP 3 + ScrollTrigger, Lenis.
+  Sem Three.js: não há cena espacial que sirva à história desta clínica.
+  Sem fotos geradas por IA: os espaços de foto aguardam as fotos reais do Spazio.
+*/
+:root{
+  --bg:#FBF8F9; --surface:#FFFFFF; --soft:#F4EDF0; --ink:#1E1419; --text:#5A4B52; --muted:#8C7C84;
+  --brand:#8E4A6B; --brand-ink:#6F3753; --brand-soft:#F3E6EC; --dark:#1F1F1F; --line:rgba(30,20,25,.10);
+  --ease:cubic-bezier(.22,1,.36,1); --ease-out:cubic-bezier(.23,1,.32,1);
+  --max:1200px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{font-family:"Manrope",system-ui,sans-serif;background:var(--bg);color:var(--text);font-size:16px;line-height:24px;font-weight:400;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+svg{display:block;flex:none}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--brand);outline-offset:4px;border-radius:8px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3,p{text-wrap:pretty}
+h1,h2,h3{text-wrap:balance;color:var(--ink);font-weight:600;letter-spacing:-.025em}
+
+/* estilos de texto (landing-page-design B1) */
+.heading-1{font-size:60px;line-height:60px}
+.heading-2{font-size:48px;line-height:48px}
+.heading-3{font-size:36px;line-height:40px}
+.heading-6{font-size:20px;line-height:28px}
+.title-2{font-size:18px;line-height:28px;font-weight:500;color:var(--ink)}
+.title-3{font-size:16px;line-height:24px;font-weight:500;color:var(--ink)}
+.title-4{font-size:14px;line-height:20px;font-weight:500}
+.body-3{font-size:16px;line-height:24px}
+.body-6{font-size:14px;line-height:20px}
+.lead{font-size:18px;line-height:28px}
+.caption-4{font-size:12px;line-height:16px;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+.caption-5{font-size:12px;line-height:16px}
+
+/* barra de prévia */
+.pbar{position:relative;z-index:70;background:var(--dark);color:#CFC4C9;text-align:center;padding:8px 16px}
+.pbar b{color:#fff;font-weight:600}
+
+/* botões */
+.btn{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:999px;background:var(--brand);color:#fff;font-size:16px;line-height:24px;font-weight:600;transition:transform 160ms var(--ease-out),background-color 300ms var(--ease);touch-action:manipulation}
+.btn:active{transform:scale(.97)}
+.btn .ar{transition:transform 300ms var(--ease)}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:var(--brand-ink)}.btn:hover .ar{transform:translateX(4px)}}
+.btn.light{background:#fff;color:var(--ink)}
+@media (hover:hover) and (pointer:fine){.btn.light:hover{background:var(--soft)}}
+.btn.sm{min-height:40px;padding:8px 16px;font-size:14px;line-height:20px}
+.btn[disabled]{opacity:.4;cursor:not-allowed}
+.btn[disabled]:active{transform:none}
+.ghost{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:12px 16px;border-radius:999px;font-weight:600;color:var(--ink);transition:background-color 300ms var(--ease)}
+@media (hover:hover) and (pointer:fine){.ghost:hover{background:var(--soft)}}
+
+/* navegação flutuante (B7) */
+.nav{position:fixed;top:48px;left:50%;transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:24px;padding:8px 8px 8px 24px;border-radius:999px;background:rgba(255,255,255,.72);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border:1px solid var(--line);box-shadow:0 8px 32px -16px rgba(30,20,25,.25);transition:top 0s,transform 500ms var(--ease)}
+.nav.up{transform:translate(-50%,-40px)}
+.brand{display:flex;flex-direction:column;color:var(--ink);font-weight:600;font-size:16px;line-height:20px;letter-spacing:-.01em;white-space:nowrap}
+.brand small{font-size:12px;line-height:16px;font-weight:500;color:var(--muted);letter-spacing:0}
+.links{display:flex;gap:4px}
+.links a{white-space:nowrap;padding:8px 12px;border-radius:999px;font-size:14px;line-height:20px;font-weight:500;color:var(--text);transition:color 300ms var(--ease),background-color 300ms var(--ease)}
+.links a:hover,.links a[aria-current="true"]{color:var(--ink);background:var(--soft)}
+.burger{display:none;width:40px;height:40px;border-radius:999px;align-items:center;justify-content:center;background:var(--soft)}
+.burger span{position:absolute;width:16px;height:1.5px;background:var(--ink);border-radius:2px;transition:transform 500ms var(--ease)}
+.burger span:first-child{transform:translateY(-3px)}.burger span:last-child{transform:translateY(3px)}
+.mo .burger span:first-child{transform:rotate(45deg)}.mo .burger span:last-child{transform:rotate(-45deg)}
+.burger{position:relative}
+.menu{position:fixed;inset:0;z-index:55;background:rgba(251,248,249,.94);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);padding:160px 24px 40px;display:flex;flex-direction:column;gap:8px;opacity:0;pointer-events:none;transition:opacity 300ms var(--ease)}
+.mo .menu{opacity:1;pointer-events:auto}
+.menu a:not(.btn){font-size:30px;line-height:36px;font-weight:600;color:var(--ink);letter-spacing:-.02em;padding:12px 0;opacity:0;transform:translateY(24px);transition:opacity 500ms var(--ease),transform 500ms var(--ease)}
+.mo .menu a:not(.btn){opacity:1;transform:none}
+.menu .btn{margin-top:24px;align-self:flex-start;opacity:0;transform:translateY(24px);transition:opacity 500ms var(--ease),transform 500ms var(--ease)}
+.mo .menu .btn{opacity:1;transform:none}
+
+/* hero */
+.hero{padding:176px 0 96px}
+.hero-grid{display:grid;grid-template-columns:1fr 440px;gap:64px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--brand);margin-bottom:24px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--brand)}
+.hero h1{max-width:680px;color:#141014}
+.hero h1 .l2{color:#4A3F45}.hero h1 .l3{color:#6E6369}
+.hero .lead{max-width:680px;margin:24px 0 32px}
+.ctas{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.proof{display:flex;align-items:center;gap:12px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line);max-width:520px}
+.stars{display:flex;gap:2px;color:#D9A23A}
+.proof b{color:var(--ink);font-weight:600}
+
+/* quiz */
+.quiz{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:32px;padding:32px;box-shadow:0 2px 4px rgba(30,20,25,.03),0 24px 64px -24px rgba(30,20,25,.18)}
+.quiz-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;color:var(--muted)}
+.steps-dots{display:flex;gap:4px}
+.steps-dots i{width:24px;height:4px;border-radius:4px;background:var(--soft);transition:background-color 300ms var(--ease)}
+.steps-dots i.on{background:var(--brand)}
+.quiz h2{font-size:24px;line-height:32px;margin-bottom:24px;min-height:64px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:12px 16px;border-radius:16px;border:1px solid var(--line);background:var(--surface);text-align:left;font-size:16px;line-height:24px;font-weight:500;color:var(--ink);transition:border-color 300ms var(--ease),background-color 300ms var(--ease),transform 160ms var(--ease-out)}
+.opt:active{transform:scale(.98)}
+.opt .dot{width:20px;height:20px;border-radius:50%;border:1.5px solid #CDBFC6;display:grid;place-items:center;transition:border-color 300ms var(--ease)}
+.opt .dot::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--brand);transform:scale(.5);opacity:0;transition:transform 300ms var(--ease-out),opacity 300ms var(--ease)}
+@media (hover:hover) and (pointer:fine){.opt:hover{border-color:rgba(142,74,107,.4)}}
+.opt[aria-checked="true"]{border-color:var(--brand);background:var(--brand-soft)}
+.opt[aria-checked="true"] .dot{border-color:var(--brand)}
+.opt[aria-checked="true"] .dot::after{transform:none;opacity:1}
+.quiz-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:24px}
+.back{min-height:40px;padding:8px 12px;border-radius:999px;font-size:14px;font-weight:600;color:var(--muted);transition:color 300ms var(--ease),opacity 300ms var(--ease)}
+.back:hover{color:var(--ink)}
+.back[hidden]{display:inline-flex;visibility:hidden}
+.qbody{transition:opacity 200ms var(--ease),transform 200ms var(--ease),filter 200ms var(--ease)}
+.qbody.swap{opacity:0;transform:translateY(8px);filter:blur(2px)}
+.qnote{display:flex;gap:16px;margin-top:16px;color:var(--muted)}
+.qnote span{display:inline-flex;align-items:center;gap:4px}
+
+/* seções */
+.sec{padding:96px 0}
+.sec-head{max-width:680px;margin-bottom:64px}
+.sec-head .eyebrow{margin-bottom:16px}
+.sec-head p{margin-top:16px}
+
+/* tagline (B11) */
+.tagline{padding:160px 0}
+.tagline p{max-width:880px;font-size:48px;line-height:56px;font-weight:600;letter-spacing:-.025em;color:var(--ink);text-wrap:balance}
+.tagline .w{color:rgba(30,20,25,.25);transition:color 600ms var(--ease)}
+.tagline .w.on{color:var(--ink)}
+.tagline .w.br{color:var(--brand)}
+.tagline .w.br:not(.on){color:rgba(142,74,107,.3)}
+
+/* como funciona */
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.fl{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:12px;min-height:280px}
+.fl .n{font-size:12px;line-height:16px;font-weight:600;color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:4px 12px;align-self:flex-start;margin-bottom:auto}
+.fl h3{margin-top:48px}
+
+/* tratamentos: lista editorial */
+.tlist{border-top:1px solid var(--line)}
+.ti{display:grid;grid-template-columns:64px 1fr 1.2fr 48px;gap:24px;align-items:center;padding:32px 0;border-bottom:1px solid var(--line);position:relative}
+.ti .idx{color:var(--muted);font-size:14px;line-height:20px;font-weight:500;font-variant-numeric:tabular-nums}
+.ti h3{font-size:30px;line-height:36px}
+.ti .go{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--ink);transition:background-color 300ms var(--ease),color 300ms var(--ease),transform 500ms var(--ease)}
+.ti::before{content:"";position:absolute;inset:0 -16px;border-radius:24px;background:var(--surface);opacity:0;transition:opacity 300ms var(--ease);z-index:-1}
+.tlist{position:relative;z-index:0}
+@media (hover:hover) and (pointer:fine){.ti:hover::before{opacity:1}.ti:hover .go{background:var(--brand);color:#fff;border-color:var(--brand);transform:rotate(-45deg)}}
+.note{margin-top:24px;color:var(--muted)}
+
+/* avaliações */
+.rev{display:grid;grid-template-columns:1fr 1.6fr;gap:16px}
+.score{background:var(--dark);color:#CFC4C9;border-radius:32px;padding:40px;display:flex;flex-direction:column;justify-content:space-between;min-height:440px}
+.score .num{font-size:128px;line-height:1;font-weight:600;letter-spacing:-.05em;color:#fff;font-variant-numeric:tabular-nums}
+.score .stars{margin:16px 0 8px}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.q{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:24px;justify-content:space-between}
+.q p{font-size:18px;line-height:28px;font-weight:500;color:var(--ink)}
+.q span{display:flex;align-items:center;gap:8px;color:var(--muted)}
+.gdot{width:16px;height:16px;border-radius:50%;background:conic-gradient(#4285F4 0 25%,#34A853 0 50%,#FBBC05 0 75%,#EA4335 0)}
+
+/* sobre */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.photo{aspect-ratio:4/5;border-radius:32px;background:var(--soft);border:1px dashed rgba(142,74,107,.35);display:grid;place-items:center;text-align:center;color:var(--brand);padding:24px;clip-path:inset(0 0 0 0 round 32px)}
+.photo div{display:flex;flex-direction:column;align-items:center;gap:8px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
+.tags span{padding:8px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:14px;line-height:20px;font-weight:500;color:var(--ink)}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:64px;align-items:start}
+.faq{border-top:1px solid var(--line)}
+.fq{border-bottom:1px solid var(--line)}
+.fq button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 0;text-align:left;font-size:18px;line-height:28px;font-weight:600;color:var(--ink)}
+.fq .pm{width:40px;height:40px;border-radius:50%;background:var(--soft);display:grid;place-items:center;transition:transform 300ms var(--ease-out),background-color 300ms var(--ease)}
+.fq[data-open] .pm{transform:rotate(45deg);background:var(--brand-soft)}
+.fa{display:grid;grid-template-rows:0fr;transition:grid-template-rows 300ms var(--ease)}
+.fq[data-open] .fa{grid-template-rows:1fr}
+.fa>div{overflow:hidden}
+.fa p{padding:0 56px 24px 0}
+
+/* contato */
+.loc{display:grid;grid-template-columns:1fr 1.3fr;gap:16px}
+.lc{background:var(--surface);border:1px solid var(--line);border-radius:32px;padding:40px;display:flex;flex-direction:column;gap:24px}
+.lr{display:flex;gap:16px}
+.ic{width:40px;height:40px;border-radius:12px;background:var(--soft);display:grid;place-items:center;color:var(--brand);flex:none}
+.lr b{display:block;font-size:12px;line-height:16px;font-weight:500;color:var(--muted)}
+.lr div{color:var(--ink)}
+.map{border-radius:32px;overflow:hidden;border:1px solid var(--line);min-height:400px;background:var(--soft)}
+.map iframe{display:block;width:100%;height:100%;min-height:400px;border:0;filter:saturate(.5)}
+
+/* final */
+.final{padding:0 0 96px}
+.fbox{background:var(--dark);border-radius:40px;padding:96px 40px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:32px}
+.fbox h2{color:#fff;max-width:680px}
+.fbox p{color:#B9ADB3;max-width:520px}
+footer{padding:48px 0 32px;border-top:1px solid var(--line)}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+footer h4{font-size:12px;line-height:16px;font-weight:500;color:var(--muted);margin-bottom:12px}
+footer a,footer p{display:block;color:var(--ink);font-size:14px;line-height:20px;margin-bottom:8px}
+footer a:hover{color:var(--brand)}
+.fb{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;color:var(--muted)}
+.wa{position:fixed;right:24px;bottom:24px;z-index:50;width:56px;height:56px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;box-shadow:0 16px 32px -12px rgba(142,74,107,.6);transition:transform 160ms var(--ease-out),opacity 300ms var(--ease)}
+.wa:active{transform:scale(.95)}
+.skip{position:absolute;left:16px;top:-80px;z-index:100;background:var(--ink);color:#fff;padding:8px 16px;border-radius:999px}
+.skip:focus{top:16px}
+
+/* estados iniciais só quando o JS está ativo (a página fica completa sem JS) */
+.js .rv{opacity:0;transform:translateY(32px)}
+.js .split .wd{display:inline-block;opacity:0;transform:translateY(24px)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+@media (max-width:1024px){
+  .hero-grid,.about,.faq-grid,.loc,.rev{grid-template-columns:1fr}
+  .hero-grid{gap:48px}
+  .quiz{max-width:560px}
+  .flow{grid-template-columns:1fr}
+  .fl{min-height:auto}.fl h3{margin-top:24px}
+  .ti{grid-template-columns:48px 1fr 48px}
+  .ti .td{grid-column:2/3}
+  .ti .go{grid-row:1/3;grid-column:3}
+  .score{min-height:auto;gap:32px}
+}
+@media (max-width:860px){
+  .links,.nav>.btn{display:none}
+  .burger{display:inline-flex}
+  .nav{gap:16px;padding:8px 8px 8px 20px;width:calc(100% - 32px);justify-content:space-between}
+}
+@media (max-width:640px){
+  .wrap{padding:0 16px}
+  .nav{top:44px}
+  .heading-1{font-size:36px;line-height:40px}
+  .heading-2{font-size:30px;line-height:36px}
+  .hero{padding:136px 0 64px}
+  .lead{font-size:16px;line-height:24px}
+  .sec{padding:64px 0}
+  .sec-head{margin-bottom:40px}
+  .tagline{padding:96px 0}
+  .tagline p{font-size:30px;line-height:36px}
+  .quiz{padding:24px;border-radius:24px}
+  .quiz h2{font-size:20px;line-height:28px;min-height:56px}
+  .quotes{grid-template-columns:1fr}
+  .score{padding:32px;border-radius:24px}.score .num{font-size:96px}
+  .ti{gap:16px;padding:24px 0}.ti h3{font-size:24px;line-height:32px}
+  .lc{padding:24px;border-radius:24px}.map{border-radius:24px}
+  .fbox{padding:64px 24px;border-radius:32px}
+  .fg{grid-template-columns:1fr}
+  .fa p{padding-right:0}
+  .proof{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition-duration:0ms!important;animation:none!important}
+  .js .rv,.js .split .wd{opacity:1!important;transform:none!important}
+  .tagline .w{color:var(--ink)!important}.tagline .w.br{color:var(--brand)!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="pbar caption-5"><b>Prévia de proposta</b> · site ainda não publicado</div>
+
+<nav class="nav" id="nav" aria-label="Principal">
+  <a href="#topo" class="brand">Spazio Giovanini<small>Estética facial e corporal</small></a>
+  <div class="links">
+    <a href="#como-funciona">Como funciona</a>
+    <a href="#tratamentos">Tratamentos</a>
+    <a href="#avaliacoes">Avaliações</a>
+    <a href="#duvidas">Dúvidas</a>
+    <a href="#contato">Contato</a>
+  </div>
+  <a class="btn sm" href="https://wa.me/5521970437215?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar avaliação</a>
+  <button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</nav>
+<div class="menu" id="menu">
+  <a href="#como-funciona">Como funciona</a><a href="#tratamentos">Tratamentos</a><a href="#avaliacoes">Avaliações</a><a href="#duvidas">Dúvidas</a><a href="#contato">Como chegar</a>
+  <a class="btn" href="https://wa.me/5521970437215?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar avaliação <svg class="ar" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 12H20M14 18L20 12L14 6"/></svg></a>
+</div>
+
+<main id="conteudo">
+<header class="hero" id="topo">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow caption-4 hi"><i></i>Recreio dos Bandeirantes · RJ</span>
+      <h1 class="heading-1 split hi">Limpeza de pele<br>feita com calma,<br>do seu jeito.</h1>
+      <p class="lead hi">Tratamentos faciais e corporais com a Dra. Cristina Giovanini, biomédica esteta. Ela avalia a sua pele e explica cada etapa antes de começar.</p>
+      <div class="ctas hi">
+        <a class="btn" href="https://wa.me/5521970437215?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar avaliação <svg class="ar" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 12H20M14 18L20 12L14 6"/></svg></a>
+        <a class="ghost" href="#como-funciona">Como funciona <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 9L12 15L5 9"/></svg></a>
+      </div>
+      <div class="proof hi">
+        <span class="stars" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.15316 5.40838C10.4198 3.13613 11.0531 2 12 2C12.9469 2 13.5802 3.13612 14.8468 5.40837L15.1745 5.99623C15.5345 6.64193 15.7144 6.96479 15.9951 7.17781C16.2757 7.39083 16.6251 7.4699 17.3241 7.62805L17.9605 7.77203C20.4201 8.32856 21.65 8.60682 21.9426 9.54773C22.2352 10.4886 21.3968 11.4691 19.7199 13.4299L19.2861 13.9372C18.8096 14.4944 18.5713 14.773 18.4641 15.1177C18.357 15.4624 18.393 15.8341 18.465 16.5776L18.5306 17.2544C18.7841 19.8706 18.9109 21.1787 18.1449 21.7602C17.3788 22.3417 16.2273 21.8115 13.9243 20.7512L13.3285 20.4768C12.6741 20.1755 12.3469 20.0248 12 20.0248C11.6531 20.0248 11.3259 20.1755 10.6715 20.4768L10.0757 20.7512C7.77268 21.8115 6.62118 22.3417 5.85515 21.7602C5.08912 21.1787 5.21588 19.8706 5.4694 17.2544L5.53498 16.5776C5.60703 15.8341 5.64305 15.4624 5.53586 15.1177C5.42868 14.773 5.19043 14.4944 4.71392 13.9372L4.2801 13.4299C2.60325 11.4691 1.76482 10.4886 2.05742 9.54773C2.35002 8.60682 3.57986 8.32856 6.03954 7.77203L6.67589 7.62805C7.37485 7.4699 7.72433 7.39083 8.00494 7.17781C8.28555 6.96479 8.46553 6.64194 8.82547 5.99623L9.15316 5.40838Z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.15316 5.40838C10.4198 3.13613 11.0531 2 12 2C12.9469 2 13.5802 3.13612 14.8468 5.40837L15.1745 5.99623C15.5345 6.64193 15.7144 6.96479 15.9951 7.17781C16.2757 7.39083 16.6251 7.4699 17.3241 7.62805L17.9605 7.77203C20.4201 8.32856 21.65 8.60682 21.9426 9.54773C22.2352 10.4886 21.3968 11.4691 19.7199 13.4299L19.2861 13.9372C18.8096 14.4944 18.5713 14.773 18.4641 15.1177C18.357 15.4624 18.393 15.8341 18.465 16.5776L18.5306 17.2544C18.7841 19.8706 18.9109 21.1787 18.1449 21.7602C17.3788 22.3417 16.2273 21.8115 13.9243 20.7512L13.3285 20.4768C12.6741 20.1755 12.3469 20.0248 12 20.0248C11.6531 20.0248 11.3259 20.1755 10.6715 20.4768L10.0757 20.7512C7.77268 21.8115 6.62118 22.3417 5.85515 21.7602C5.08912 21.1787 5.21588 19.8706 5.4694 17.2544L5.53498 16.5776C5.60703 15.8341 5.64305 15.4624 5.53586 15.1177C5.42868 14.773 5.19043 14.4944 4.71392 13.9372L4.2801 13.4299C2.60325 11.4691 1.76482 10.4886 2.05742 9.54773C2.35002 8.60682 3.57986 8.32856 6.03954 7.77203L6.67589 7.62805C7.37485 7.4699 7.72433 7.39083 8.00494 7.17781C8.28555 6.96479 8.46553 6.64194 8.82547 5.99623L9.15316 5.40838Z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.15316 5.40838C10.4198 3.13613 11.0531 2 12 2C12.9469 2 13.5802 3.13612 14.8468 5.40837L15.1745 5.99623C15.5345 6.64193 15.7144 6.96479 15.9951 7.17781C16.2757 7.39083 16.6251 7.4699 17.3241 7.62805L17.9605 7.77203C20.4201 8.32856 21.65 8.60682 21.9426 9.54773C22.2352 10.4886 21.3968 11.4691 19.7199 13.4299L19.2861 13.9372C18.8096 14.4944 18.5713 14.773 18.4641 15.1177C18.357 15.4624 18.393 15.8341 18.465 16.5776L18.5306 17.2544C18.7841 19.8706 18.9109 21.1787 18.1449 21.7602C17.3788 22.3417 16.2273 21.8115 13.9243 20.7512L13.3285 20.4768C12.6741 20.1755 12.3469 20.0248 12 20.0248C11.6531 20.0248 11.3259 20.1755 10.6715 20.4768L10.0757 20.7512C7.77268 21.8115 6.62118 22.3417 5.85515 21.7602C5.08912 21.1787 5.21588 19.8706 5.4694 17.2544L5.53498 16.5776C5.60703 15.8341 5.64305 15.4624 5.53586 15.1177C5.42868 14.773 5.19043 14.4944 4.71392 13.9372L4.2801 13.4299C2.60325 11.4691 1.76482 10.4886 2.05742 9.54773C2.35002 8.60682 3.57986 8.32856 6.03954 7.77203L6.67589 7.62805C7.37485 7.4699 7.72433 7.39083 8.00494 7.17781C8.28555 6.96479 8.46553 6.64194 8.82547 5.99623L9.15316 5.40838Z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.15316 5.40838C10.4198 3.13613 11.0531 2 12 2C12.9469 2 13.5802 3.13612 14.8468 5.40837L15.1745 5.99623C15.5345 6.64193 15.7144 6.96479 15.9951 7.17781C16.2757 7.39083 16.6251 7.4699 17.3241 7.62805L17.9605 7.77203C20.4201 8.32856 21.65 8.60682 21.9426 9.54773C22.2352 10.4886 21.3968 11.4691 19.7199 13.4299L19.2861 13.9372C18.8096 14.4944 18.5713 14.773 18.4641 15.1177C18.357 15.4624 18.393 15.8341 18.465 16.5776L18.5306 17.2544C18.7841 19.8706 18.9109 21.1787 18.1449 21.7602C17.3788 22.3417 16.2273 21.8115 13.9243 20.7512L13.3285 20.4768C12.6741 20.1755 12.3469 20.0248 12 20.0248C11.6531 20.0248 11.3259 20.1755 10.6715 20.4768L10.0757 20.7512C7.77268 21.8115 6.62118 22.3417 5.85515 21.7602C5.08912 21.1787 5.21588 19.8706 5.4694 17.2544L5.53498 16.5776C5.60703 15.8341 5.64305 15.4624 5.53586 15.1177C5.42868 14.773 5.19043 14.4944 4.71392 13.9372L4.2801 13.4299C2.60325 11.4691 1.76482 10.4886 2.05742 9.54773C2.35002 8.60682 3.57986 8.32856 6.03954 7.77203L6.67589 7.62805C7.37485 7.4699 7.72433 7.39083 8.00494 7.17781C8.28555 6.96479 8.46553 6.64194 8.82547 5.99623L9.15316 5.40838Z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.15316 5.40838C10.4198 3.13613 11.0531 2 12 2C12.9469 2 13.5802 3.13612 14.8468 5.40837L15.1745 5.99623C15.5345 6.64193 15.7144 6.96479 15.9951 7.17781C16.2757 7.39083 16.6251 7.4699 17.3241 7.62805L17.9605 7.77203C20.4201 8.32856 21.65 8.60682 21.9426 9.54773C22.2352 10.4886 21.3968 11.4691 19.7199 13.4299L19.2861 13.9372C18.8096 14.4944 18.5713 14.773 18.4641 15.1177C18.357 15.4624 18.393 15.8341 18.465 16.5776L18.5306 17.2544C18.7841 19.8706 18.9109 21.1787 18.1449 21.7602C17.3788 22.3417 16.2273 21.8115 13.9243 20.7512L13.3285 20.4768C12.6741 20.1755 12.3469 20.0248 12 20.0248C11.6531 20.0248 11.3259 20.1755 10.6715 20.4768L10.0757 20.7512C7.77268 21.8115 6.62118 22.3417 5.85515 21.7602C5.08912 21.1787 5.21588 19.8706 5.4694 17.2544L5.53498 16.5776C5.60703 15.8341 5.64305 15.4624 5.53586 15.1177C5.42868 14.773 5.19043 14.4944 4.71392 13.9372L4.2801 13.4299C2.60325 11.4691 1.76482 10.4886 2.05742 9.54773C2.35002 8.60682 3.57986 8.32856 6.03954 7.77203L6.67589 7.62805C7.37485 7.4699 7.72433 7.39083 8.00494 7.17781C8.28555 6.96479 8.46553 6.64194 8.82547 5.99623L9.15316 5.40838Z"/></svg></span>
+        <span class="body-6"><b>5,0 no Google</b> · 174 avaliações de clientes</span>
+      </div>
+    </div>
+
+    <div class="quiz hi" id="quiz" aria-labelledby="qq">
+      <div class="quiz-top">
+        <span class="caption-4">Por onde começar</span>
+        <span class="steps-dots" aria-hidden="true"><i class="on"></i><i></i><i></i></span>
+      </div>
+      <div class="qbody" id="qbody">
+        <p class="sr" id="qstep" aria-live="polite">Pergunta 1 de 3</p>
+        <h2 id="qq">O que você quer cuidar primeiro?</h2>
+        <div class="opts" id="qopts" role="radiogroup" aria-labelledby="qq"></div>
+      </div>
+      <div class="quiz-foot">
+        <button class="back" id="qback" hidden>Voltar</button>
+        <button class="btn" id="qnext" disabled><span id="qlabel">Continuar</span> <svg class="ar" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 12H20M14 18L20 12L14 6"/></svg></button>
+      </div>
+      <div class="qnote caption-5"><span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M21 11.9914C21 11.4234 21 10.8996 21 10.4167C21 7.21907 21 5.62028 20.6225 5.08241C20.245 4.54454 18.7417 4.02996 15.7351 3.00079L15.1623 2.80472C13.595 2.26824 12.8114 2 12 2C11.1886 2 10.405 2.26824 8.83772 2.80472L8.26491 3.00079C5.25832 4.02996 3.75503 4.54454 3.37752 5.08241C3 5.62028 3 7.21907 3 10.4167C3 10.8996 3 11.4234 3 11.9914C3 17.6294 7.23896 20.3655 9.89856 21.5273C10.62 21.8424 10.9807 22 12 22C13.0193 22 13.38 21.8424 14.1014 21.5273C16.761 20.3655 21 17.6294 21 11.9914Z"/><path stroke-linejoin="round" d="M9.5 12.4L10.9286 14L14.5 10"/></g></svg>Sem compromisso</span><span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M22 12C22 17.5228 17.5228 22 12 22C10.4003 22 8.88837 21.6244 7.54753 20.9565C7.19121 20.7791 6.78393 20.72 6.39939 20.8229L4.17335 21.4185C3.20701 21.677 2.32295 20.793 2.58151 19.8267L3.17712 17.6006C3.28001 17.2161 3.22094 16.8088 3.04346 16.4525C2.37562 15.1116 2 13.5997 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z"/><path stroke-linejoin="round" d="M8 12H8.009M11.991 12H12M15.991 12H16"/></g></svg>Resposta pelo WhatsApp</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="sec" id="como-funciona">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow caption-4 rv"><i></i>Como funciona</span>
+      <h2 class="heading-2 split">Da primeira mensagem aos cuidados em casa.</h2>
+      <p class="lead rv">A limpeza de pele é o tratamento mais citado por quem passa pelo Spazio. Ela segue sempre o mesmo caminho.</p>
+    </div>
+    <div class="flow">
+      <article class="fl rv"><span class="n">01</span><h3 class="heading-6">Agendamento e anamnese</h3><p>Você marca pelo WhatsApp e responde uma anamnese sobre o seu histórico antes da primeira sessão.</p></article>
+      <article class="fl rv"><span class="n">02</span><h3 class="heading-6">Avaliação da pele</h3><p>A Dra. Cristina analisa a sua pele e define o protocolo para o seu caso, sem pacote pronto.</p></article>
+      <article class="fl rv"><span class="n">03</span><h3 class="heading-6">Sessão e cuidados em casa</h3><p>Cada passo é explicado antes. No final, você sai com as orientações para manter o cuidado entre as sessões.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="tagline" aria-label="Nossa forma de atender">
+  <div class="wrap">
+    <p id="tag">Aqui ninguém tem pressa. Cada pele é avaliada antes, cada etapa é explicada, e você sai sabendo <span data-br>como cuidar de si em casa.</span></p>
+  </div>
+</section>
+
+<section class="sec" id="tratamentos">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow caption-4 rv"><i></i>Tratamentos</span>
+      <h2 class="heading-2 split">Rosto e corpo, no mesmo espaço.</h2>
+    </div>
+    <div class="tlist">
+      <a class="ti" href="https://wa.me/5521970437215?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20limpeza%20de%20pele." target="_blank" rel="noopener"><span class="idx">01</span><h3>Limpeza de pele</h3><p class="td">Higienização profunda com protocolo definido para o seu tipo de pele.</p><span class="go" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 12H20M14 18L20 12L14 6"/></svg></span><span class="sr">Perguntar no WhatsApp</span></a>
+      <a class="ti" href="https://wa.me/5521970437215?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20est%C3%A9tica%20facial." target="_blank" rel="noopener"><span class="idx">02</span><h3>Estética facial</h3><p class="td">Tratamentos para acne, manchas e textura, incluindo jato de plasma.</p><span class="go" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 12H20M14 18L20 12L14 6"/></svg></span><span class="sr">Perguntar no WhatsApp</span></a>
+      <a class="ti" href="https://wa.me/5521970437215?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20est%C3%A9tica%20corporal." target="_blank" rel="noopener"><span class="idx">03</span><h3>Estética corporal</h3><p class="td">Massagem modeladora e drenagem, com atendimento no corpo todo.</p><span class="go" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 12H20M14 18L20 12L14 6"/></svg></span><span class="sr">Perguntar no WhatsApp</span></a>
+      <a class="ti" href="https://wa.me/5521970437215?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20micropigmenta%C3%A7%C3%A3o." target="_blank" rel="noopener"><span class="idx">04</span><h3>Micropigmentação</h3><p class="td">Sobrancelhas fio a fio e despigmentação.</p><span class="go" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 12H20M14 18L20 12L14 6"/></svg></span><span class="sr">Perguntar no WhatsApp</span></a>
+      <a class="ti" href="https://wa.me/5521970437215?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20depila%C3%A7%C3%A3o%20a%20laser." target="_blank" rel="noopener"><span class="idx">05</span><h3>Depilação a laser</h3><p class="td">Sessões planejadas de acordo com a área e o tipo de pele.</p><span class="go" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 12H20M14 18L20 12L14 6"/></svg></span><span class="sr">Perguntar no WhatsApp</span></a>
+      <a class="ti" href="https://wa.me/5521970437215?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20remo%C3%A7%C3%A3o%20de%20tatuagem." target="_blank" rel="noopener"><span class="idx">06</span><h3>Remoção de tatuagem</h3><p class="td">Também para quem quer refazer uma micropigmentação antiga.</p><span class="go" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 12H20M14 18L20 12L14 6"/></svg></span><span class="sr">Perguntar no WhatsApp</span></a>
+    </div>
+    <p class="note body-6 rv">A indicação de qualquer tratamento depende de avaliação individual.</p>
+  </div>
+</section>
+
+<section class="sec" id="avaliacoes">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow caption-4 rv"><i></i>Avaliações no Google</span>
+      <h2 class="heading-2 split">O que as clientes contam.</h2>
+    </div>
+    <div class="rev">
+      <div class="score rv">
+        <span class="caption-4">Nota média no Google</span>
+        <div>
+          <div class="num" data-count="5">5,0</div>
+          <div class="stars" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.15316 5.40838C10.4198 3.13613 11.0531 2 12 2C12.9469 2 13.5802 3.13612 14.8468 5.40837L15.1745 5.99623C15.5345 6.64193 15.7144 6.96479 15.9951 7.17781C16.2757 7.39083 16.6251 7.4699 17.3241 7.62805L17.9605 7.77203C20.4201 8.32856 21.65 8.60682 21.9426 9.54773C22.2352 10.4886 21.3968 11.4691 19.7199 13.4299L19.2861 13.9372C18.8096 14.4944 18.5713 14.773 18.4641 15.1177C18.357 15.4624 18.393 15.8341 18.465 16.5776L18.5306 17.2544C18.7841 19.8706 18.9109 21.1787 18.1449 21.7602C17.3788 22.3417 16.2273 21.8115 13.9243 20.7512L13.3285 20.4768C12.6741 20.1755 12.3469 20.0248 12 20.0248C11.6531 20.0248 11.3259 20.1755 10.6715 20.4768L10.0757 20.7512C7.77268 21.8115 6.62118 22.3417 5.85515 21.7602C5.08912 21.1787 5.21588 19.8706 5.4694 17.2544L5.53498 16.5776C5.60703 15.8341 5.64305 15.4624 5.53586 15.1177C5.42868 14.773 5.19043 14.4944 4.71392 13.9372L4.2801 13.4299C2.60325 11.4691 1.76482 10.4886 2.05742 9.54773C2.35002 8.60682 3.57986 8.32856 6.03954 7.77203L6.67589 7.62805C7.37485 7.4699 7.72433 7.39083 8.00494 7.17781C8.28555 6.96479 8.46553 6.64194 8.82547 5.99623L9.15316 5.40838Z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.15316 5.40838C10.4198 3.13613 11.0531 2 12 2C12.9469 2 13.5802 3.13612 14.8468 5.40837L15.1745 5.99623C15.5345 6.64193 15.7144 6.96479 15.9951 7.17781C16.2757 7.39083 16.6251 7.4699 17.3241 7.62805L17.9605 7.77203C20.4201 8.32856 21.65 8.60682 21.9426 9.54773C22.2352 10.4886 21.3968 11.4691 19.7199 13.4299L19.2861 13.9372C18.8096 14.4944 18.5713 14.773 18.4641 15.1177C18.357 15.4624 18.393 15.8341 18.465 16.5776L18.5306 17.2544C18.7841 19.8706 18.9109 21.1787 18.1449 21.7602C17.3788 22.3417 16.2273 21.8115 13.9243 20.7512L13.3285 20.4768C12.6741 20.1755 12.3469 20.0248 12 20.0248C11.6531 20.0248 11.3259 20.1755 10.6715 20.4768L10.0757 20.7512C7.77268 21.8115 6.62118 22.3417 5.85515 21.7602C5.08912 21.1787 5.21588 19.8706 5.4694 17.2544L5.53498 16.5776C5.60703 15.8341 5.64305 15.4624 5.53586 15.1177C5.42868 14.773 5.19043 14.4944 4.71392 13.9372L4.2801 13.4299C2.60325 11.4691 1.76482 10.4886 2.05742 9.54773C2.35002 8.60682 3.57986 8.32856 6.03954 7.77203L6.67589 7.62805C7.37485 7.4699 7.72433 7.39083 8.00494 7.17781C8.28555 6.96479 8.46553 6.64194 8.82547 5.99623L9.15316 5.40838Z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.15316 5.40838C10.4198 3.13613 11.0531 2 12 2C12.9469 2 13.5802 3.13612 14.8468 5.40837L15.1745 5.99623C15.5345 6.64193 15.7144 6.96479 15.9951 7.17781C16.2757 7.39083 16.6251 7.4699 17.3241 7.62805L17.9605 7.77203C20.4201 8.32856 21.65 8.60682 21.9426 9.54773C22.2352 10.4886 21.3968 11.4691 19.7199 13.4299L19.2861 13.9372C18.8096 14.4944 18.5713 14.773 18.4641 15.1177C18.357 15.4624 18.393 15.8341 18.465 16.5776L18.5306 17.2544C18.7841 19.8706 18.9109 21.1787 18.1449 21.7602C17.3788 22.3417 16.2273 21.8115 13.9243 20.7512L13.3285 20.4768C12.6741 20.1755 12.3469 20.0248 12 20.0248C11.6531 20.0248 11.3259 20.1755 10.6715 20.4768L10.0757 20.7512C7.77268 21.8115 6.62118 22.3417 5.85515 21.7602C5.08912 21.1787 5.21588 19.8706 5.4694 17.2544L5.53498 16.5776C5.60703 15.8341 5.64305 15.4624 5.53586 15.1177C5.42868 14.773 5.19043 14.4944 4.71392 13.9372L4.2801 13.4299C2.60325 11.4691 1.76482 10.4886 2.05742 9.54773C2.35002 8.60682 3.57986 8.32856 6.03954 7.77203L6.67589 7.62805C7.37485 7.4699 7.72433 7.39083 8.00494 7.17781C8.28555 6.96479 8.46553 6.64194 8.82547 5.99623L9.15316 5.40838Z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.15316 5.40838C10.4198 3.13613 11.0531 2 12 2C12.9469 2 13.5802 3.13612 14.8468 5.40837L15.1745 5.99623C15.5345 6.64193 15.7144 6.96479 15.9951 7.17781C16.2757 7.39083 16.6251 7.4699 17.3241 7.62805L17.9605 7.77203C20.4201 8.32856 21.65 8.60682 21.9426 9.54773C22.2352 10.4886 21.3968 11.4691 19.7199 13.4299L19.2861 13.9372C18.8096 14.4944 18.5713 14.773 18.4641 15.1177C18.357 15.4624 18.393 15.8341 18.465 16.5776L18.5306 17.2544C18.7841 19.8706 18.9109 21.1787 18.1449 21.7602C17.3788 22.3417 16.2273 21.8115 13.9243 20.7512L13.3285 20.4768C12.6741 20.1755 12.3469 20.0248 12 20.0248C11.6531 20.0248 11.3259 20.1755 10.6715 20.4768L10.0757 20.7512C7.77268 21.8115 6.62118 22.3417 5.85515 21.7602C5.08912 21.1787 5.21588 19.8706 5.4694 17.2544L5.53498 16.5776C5.60703 15.8341 5.64305 15.4624 5.53586 15.1177C5.42868 14.773 5.19043 14.4944 4.71392 13.9372L4.2801 13.4299C2.60325 11.4691 1.76482 10.4886 2.05742 9.54773C2.35002 8.60682 3.57986 8.32856 6.03954 7.77203L6.67589 7.62805C7.37485 7.4699 7.72433 7.39083 8.00494 7.17781C8.28555 6.96479 8.46553 6.64194 8.82547 5.99623L9.15316 5.40838Z"/></svg><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.15316 5.40838C10.4198 3.13613 11.0531 2 12 2C12.9469 2 13.5802 3.13612 14.8468 5.40837L15.1745 5.99623C15.5345 6.64193 15.7144 6.96479 15.9951 7.17781C16.2757 7.39083 16.6251 7.4699 17.3241 7.62805L17.9605 7.77203C20.4201 8.32856 21.65 8.60682 21.9426 9.54773C22.2352 10.4886 21.3968 11.4691 19.7199 13.4299L19.2861 13.9372C18.8096 14.4944 18.5713 14.773 18.4641 15.1177C18.357 15.4624 18.393 15.8341 18.465 16.5776L18.5306 17.2544C18.7841 19.8706 18.9109 21.1787 18.1449 21.7602C17.3788 22.3417 16.2273 21.8115 13.9243 20.7512L13.3285 20.4768C12.6741 20.1755 12.3469 20.0248 12 20.0248C11.6531 20.0248 11.3259 20.1755 10.6715 20.4768L10.0757 20.7512C7.77268 21.8115 6.62118 22.3417 5.85515 21.7602C5.08912 21.1787 5.21588 19.8706 5.4694 17.2544L5.53498 16.5776C5.60703 15.8341 5.64305 15.4624 5.53586 15.1177C5.42868 14.773 5.19043 14.4944 4.71392 13.9372L4.2801 13.4299C2.60325 11.4691 1.76482 10.4886 2.05742 9.54773C2.35002 8.60682 3.57986 8.32856 6.03954 7.77203L6.67589 7.62805C7.37485 7.4699 7.72433 7.39083 8.00494 7.17781C8.28555 6.96479 8.46553 6.64194 8.82547 5.99623L9.15316 5.40838Z"/></svg></div>
+          <p class="body-6">174 avaliações de clientes</p>
+        </div>
+      </div>
+      <div class="quotes">
+        <figure class="q rv"><p>“Fui fazer uma limpeza de pele, mas saí de lá com uma sessão de relaxamento.”</p><span class="caption-5"><i class="gdot"></i>Avaliação no Google</span></figure>
+        <figure class="q rv"><p>“Ela olha para a pele de forma individual, explica cada procedimento com muita clareza.”</p><span class="caption-5"><i class="gdot"></i>Avaliação no Google</span></figure>
+        <figure class="q rv"><p>“A massagem modeladora e a drenagem são incríveis.”</p><span class="caption-5"><i class="gdot"></i>Avaliação no Google</span></figure>
+        <figure class="q rv"><p>“Já sou cliente desde 2018. Sempre muito bem atendida e com muito carinho.”</p><span class="caption-5"><i class="gdot"></i>Avaliação no Google</span></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap about">
+    <div class="photo rv" role="img" aria-label="Espaço reservado para a foto da Dra. Cristina"><div><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><circle cx="12" cy="13" r="3"/><path d="M14.2222 21H9.77778C6.65675 21 5.09624 21 3.97524 20.2646C3.48995 19.9462 3.07328 19.5371 2.74902 19.0607C2 17.9601 2 16.4279 2 13.3636C2 10.2994 2 8.76721 2.74902 7.6666C3.07328 7.19014 3.48995 6.78104 3.97524 6.46268C4.69555 5.99013 5.59733 5.82123 6.978 5.76086C7.63685 5.76086 8.20412 5.27068 8.33333 4.63636C8.52715 3.68489 9.37805 3 10.3663 3H13.6337C14.6219 3 15.4728 3.68489 15.6667 4.63636C15.7959 5.27068 16.3631 5.76086 17.022 5.76086C18.4027 5.82123 19.3044 5.99013 20.0248 6.46268C20.51 6.78104 20.9267 7.19014 21.251 7.6666C22 8.76721 22 10.2994 22 13.3636C22 16.4279 22 17.9601 21.251 19.0607C20.9267 19.5371 20.51 19.9462 20.0248 20.2646C18.9038 21 17.3433 21 14.2222 21Z"/><path d="M19 10H18"/></g></svg><span class="title-4">Foto real da Dra. Cristina no Spazio</span><span class="caption-5">Entra quando vocês enviarem pelo formulário</span></div></div>
+    <div>
+      <span class="eyebrow caption-4 rv"><i></i>Quem atende</span>
+      <h2 class="heading-2 split">Dra. Cristina Giovanini</h2>
+      <p class="lead rv" style="margin-top:24px">Biomédica esteta à frente do Spazio Giovanini, no Recreio. Atende com um olhar individual para cada pele, explica cada etapa do tratamento e orienta os cuidados para fazer em casa.</p>
+      <div class="tags rv"><span>Biomédica esteta</span><span>Empresa de empreendedoras</span><span>Espaço acolhedor LGBTQ+</span><span>Ambiente climatizado</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="duvidas">
+  <div class="wrap faq-grid">
+    <div class="sec-head">
+      <span class="eyebrow caption-4 rv"><i></i>Dúvidas frequentes</span>
+      <h2 class="heading-2 split">Antes de agendar.</h2>
+      <p class="lead rv">Ficou alguma pergunta? Responda pelo WhatsApp e a equipe te ajuda.</p>
+    </div>
+    <div class="faq rv">
+      <div class="fq"><button aria-expanded="false"><span>Com que frequência devo fazer limpeza de pele?</span><span class="pm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M4 12L20 12"/><path d="M12.0204 4L12.0205 20.0003"/></g></svg></span></button><div class="fa"><div><p>Depende do tipo e das necessidades da sua pele. Na avaliação, a Dra. Cristina indica o intervalo mais adequado para o seu caso.</p></div></div></div>
+      <div class="fq"><button aria-expanded="false"><span>A limpeza de pele incomoda?</span><span class="pm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M4 12L20 12"/><path d="M12.0204 4L12.0205 20.0003"/></g></svg></span></button><div class="fa"><div><p>A sensação varia de pessoa para pessoa. Cada etapa é explicada antes e o atendimento respeita o seu ritmo.</p></div></div></div>
+      <div class="fq"><button aria-expanded="false"><span>Vocês tratam acne e manchas?</span><span class="pm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M4 12L20 12"/><path d="M12.0204 4L12.0205 20.0003"/></g></svg></span></button><div class="fa"><div><p>Sim, com protocolos definidos depois da avaliação da pele. O número de sessões e o que esperar variam de caso para caso.</p></div></div></div>
+      <div class="fq"><button aria-expanded="false"><span>O que acontece antes da primeira sessão?</span><span class="pm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M4 12L20 12"/><path d="M12.0204 4L12.0205 20.0003"/></g></svg></span></button><div class="fa"><div><p>É feita uma anamnese para entender o seu histórico e os seus objetivos. As orientações específicas são passadas no agendamento.</p></div></div></div>
+      <div class="fq"><button aria-expanded="false"><span>Atendem também o corpo?</span><span class="pm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M4 12L20 12"/><path d="M12.0204 4L12.0205 20.0003"/></g></svg></span></button><div class="fa"><div><p>Sim. O Spazio faz massagem modeladora, drenagem, depilação a laser e outros tratamentos corporais.</p></div></div></div>
+      <div class="fq"><button aria-expanded="false"><span>Como faço para agendar?</span><span class="pm" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M4 12L20 12"/><path d="M12.0204 4L12.0205 20.0003"/></g></svg></span></button><div class="fa"><div><p>Pelo WhatsApp (21) 97043-7215. O atendimento é com hora marcada.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="contato">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow caption-4 rv"><i></i>Como chegar</span>
+      <h2 class="heading-2 split">No Recreio, no One Offices.</h2>
+    </div>
+    <div class="loc">
+      <div class="lc rv">
+        <div class="lr"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M13.4629 21.6744C12.5343 22.1085 11.4657 22.1085 10.5371 21.6744C6.55332 19.8124 4 14.6055 4 10.1433C4 5.64588 7.58172 2 12 2C16.4183 2 20 5.64588 20 10.1433C20 14.6055 17.4467 19.8124 13.4629 21.6744Z"/><circle cx="12" cy="10" r="3"/></g></svg></span><div><b>Endereço</b>Av. das Américas, 18.000, Bloco B, sala 408<br>One Offices · Recreio dos Bandeirantes</div></div>
+        <div class="lr"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M22 12C22 17.5228 17.5228 22 12 22C10.4003 22 8.88837 21.6244 7.54753 20.9565C7.19121 20.7791 6.78393 20.72 6.39939 20.8229L4.17335 21.4185C3.20701 21.677 2.32295 20.793 2.58151 19.8267L3.17712 17.6006C3.28001 17.2161 3.22094 16.8088 3.04346 16.4525C2.37562 15.1116 2 13.5997 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z"/><path stroke-linejoin="round" d="M8 12H8.009M11.991 12H12M15.991 12H16"/></g></svg></span><div><b>WhatsApp</b>(21) 97043-7215</div></div>
+        <div class="lr"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path stroke-linejoin="round" d="M12 8V12L14.5 14.5"/></g></svg></span><div><b>Atendimento</b>Com hora marcada</div></div>
+        <div class="ctas" style="margin-top:8px">
+          <a class="btn" href="https://wa.me/5521970437215?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar avaliação <svg class="ar" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 12H20M14 18L20 12L14 6"/></svg></a>
+          <a class="ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Spazio+Giovanini+Recreio+dos+Bandeirantes" target="_blank" rel="noopener">Abrir no Maps</a>
+        </div>
+      </div>
+      <div class="map rv"><iframe title="Mapa do Spazio Giovanini" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Av.+das+Am%C3%A9ricas,+18000,+Recreio+dos+Bandeirantes,+Rio+de+Janeiro&amp;output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<div class="final">
+  <div class="wrap">
+    <div class="fbox rv">
+      <h2 class="heading-2">Sua pele merece esse momento.</h2>
+      <p class="lead">Conte o que você quer cuidar. A equipe responde pelo WhatsApp e encontra um horário para a sua avaliação.</p>
+      <a class="btn light" href="https://wa.me/5521970437215?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar avaliação <svg class="ar" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 12H20M14 18L20 12L14 6"/></svg></a>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div><a href="#topo" class="brand">Spazio Giovanini<small>Estética facial e corporal</small></a><p style="margin-top:16px;color:var(--text);max-width:320px">Limpeza de pele e estética facial e corporal no Recreio dos Bandeirantes, Rio de Janeiro.</p></div>
+      <div><h4>Navegação</h4><a href="#como-funciona">Como funciona</a><a href="#tratamentos">Tratamentos</a><a href="#avaliacoes">Avaliações</a><a href="#duvidas">Dúvidas</a></div>
+      <div><h4>Contato</h4><a href="https://wa.me/5521970437215?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">WhatsApp (21) 97043-7215</a><p>Av. das Américas, 18.000, Bloco B, sala 408<br>One Offices · Recreio</p></div>
+    </div>
+    <div class="fb caption-5"><span>© 2026 Spazio Giovanini</span><span>Responsável técnica: Dra. Cristina Giovanini · [registro profissional]</span></div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/5521970437215?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M22 12C22 17.5228 17.5228 22 12 22C10.4003 22 8.88837 21.6244 7.54753 20.9565C7.19121 20.7791 6.78393 20.72 6.39939 20.8229L4.17335 21.4185C3.20701 21.677 2.32295 20.793 2.58151 19.8267L3.17712 17.6006C3.28001 17.2161 3.22094 16.8088 3.04346 16.4525C2.37562 15.1116 2 13.5997 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z"/><path stroke-linejoin="round" d="M8 12H8.009M11.991 12H12M15.991 12H16"/></g></svg></a>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script>
+(function(){
+  var WA='5521970437215';
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hasG=!!window.gsap;
+  function showAll(){document.documentElement.classList.remove('js')}
+  if(!hasG){showAll()}
+
+  /* divide títulos em palavras, mantendo o texto inteiro para leitores de tela */
+  document.querySelectorAll('.split').forEach(function(h){
+    var full=h.textContent.replace(/\s+/g,' ').trim();
+    var html=h.innerHTML.split(/<br\s*\/?>/i).map(function(line,k){
+      return '<span class="l'+(k+1)+'">'+line.trim().split(/\s+/).map(function(w){return '<span class="wd" aria-hidden="true">'+w+'</span>'}).join(' ')+'</span>';
+    }).join('<br>');
+    h.innerHTML='<span class="sr">'+full+'</span>'+html;
+  });
+
+  /* tagline palavra por palavra (B11) */
+  var tag=document.getElementById('tag');
+  (function(){
+    var out=[];
+    tag.childNodes.forEach(function(n){
+      var br=n.nodeType===1&&n.hasAttribute('data-br');
+      (n.textContent||'').trim().split(/\s+/).forEach(function(w){if(w)out.push('<span class="w'+(br?' br':'')+'">'+w+'</span>')});
+    });
+    var full=tag.textContent.replace(/\s+/g,' ').trim();
+    tag.setAttribute('aria-label',full);
+    tag.innerHTML=out.join(' ');
+  })();
+
+  /* Lenis como único motor de rolagem suave, ligado ao ScrollTrigger */
+  var lenis=null;
+  if(hasG){gsap.registerPlugin(ScrollTrigger)}
+  if(hasG&&!reduce&&window.Lenis){
+    lenis=new Lenis({duration:1.15,easing:function(t){return 1-Math.pow(1-t,4)}});
+    lenis.on('scroll',ScrollTrigger.update);
+    gsap.ticker.add(function(t){lenis.raf(t*1000)});
+    gsap.ticker.lagSmoothing(0);
+    document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href');if(id.length<2)return;var t=document.querySelector(id);if(!t)return;e.preventDefault();closeMenu();lenis.scrollTo(t,{offset:-96})})});
+  }
+
+  if(hasG&&!reduce){
+    var E='expo.out';
+    /* intro do hero */
+    var tl=gsap.timeline({defaults:{ease:E}});
+    tl.fromTo('.hero .eyebrow',{opacity:0,y:16},{opacity:1,y:0,duration:.8})
+      .to('.hero h1 .wd',{opacity:1,y:0,duration:1.1,stagger:.06},'-=.5')
+      .fromTo('.hero .lead,.hero .ctas,.hero .proof',{opacity:0,y:24},{opacity:1,y:0,duration:1,stagger:.08},'-=.8')
+      .fromTo('#quiz',{opacity:0,y:40,scale:.98},{opacity:1,y:0,scale:1,duration:1.2},'-=1.1');
+    gsap.set('.hero .hi',{opacity:1});
+    /* títulos das seções palavra por palavra */
+    document.querySelectorAll('.sec .split, .about .split').forEach(function(h){
+      gsap.to(h.querySelectorAll('.wd'),{opacity:1,y:0,duration:1,ease:E,stagger:.05,scrollTrigger:{trigger:h,start:'top 85%',once:true}});
+    });
+    /* blocos */
+    ScrollTrigger.batch('.rv',{start:'top 88%',once:true,onEnter:function(b){gsap.to(b,{opacity:1,y:0,duration:.8,ease:E,stagger:.08})}});
+    /* tagline: cada palavra acende ao cruzar a linha */
+    var ws=tag.querySelectorAll('.w');
+    ScrollTrigger.create({trigger:tag,start:'top 75%',end:'bottom 45%',onUpdate:function(s){var n=Math.round(s.progress*ws.length);ws.forEach(function(w,i){w.classList.toggle('on',i<n)})}});
+    /* contagem da nota */
+    var num=document.querySelector('[data-count]');
+    ScrollTrigger.create({trigger:num,start:'top 85%',once:true,onEnter:function(){var o={v:0};gsap.to(o,{v:5,duration:1.4,ease:'power3.out',onUpdate:function(){num.textContent=o.v.toFixed(1).replace('.',',')}})}});
+    /* lista de tratamentos: entrada da linha */
+    gsap.utils.toArray('.ti').forEach(function(r,i){gsap.fromTo(r,{opacity:0,y:24},{opacity:1,y:0,duration:.8,ease:E,scrollTrigger:{trigger:r,start:'top 92%',once:true}})});
+    addEventListener('load',function(){ScrollTrigger.refresh()});
+    if(document.fonts)document.fonts.ready.then(function(){ScrollTrigger.refresh()});
+  } else {
+    showAll();
+    tag.querySelectorAll('.w').forEach(function(w){w.classList.add('on')});
+  }
+
+  /* navegação: esconde ao descer, volta ao subir; marca a seção atual */
+  var nav=document.getElementById('nav'),lastY=0;
+  addEventListener('scroll',function(){var y=scrollY;nav.style.top=(y>40?'16px':'');if(!document.body.classList.contains('mo'))nav.classList.toggle('up',y>lastY&&y>400);lastY=y},{passive:true});
+  var links=document.querySelectorAll('.links a');
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.setAttribute('aria-current',a.getAttribute('href')==='#'+e.target.id?'true':'false')})}})},{rootMargin:'-45% 0px -50% 0px'});document.querySelectorAll('main section[id]').forEach(function(s){io.observe(s)})}
+
+  /* menu móvel: painel em tela cheia, links entram em sequência (60ms, até 400ms) */
+  var burger=document.querySelector('.burger'),menu=document.getElementById('menu');
+  menu.querySelectorAll('a').forEach(function(a,i){a.style.transitionDelay=Math.min(i*60,400)+'ms'});
+  function closeMenu(){document.body.classList.remove('mo');burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Abrir menu');if(lenis)lenis.start()}
+  burger.addEventListener('click',function(){var o=document.body.classList.toggle('mo');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Fechar menu':'Abrir menu');nav.classList.remove('up');if(lenis){o?lenis.stop():lenis.start()}});
+  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeMenu)});
+  addEventListener('keydown',function(e){if(e.key==='Escape')closeMenu()});
+
+  /* FAQ */
+  document.querySelectorAll('.fq button').forEach(function(b){b.addEventListener('click',function(){var f=b.parentElement,o=f.hasAttribute('data-open');o?f.removeAttribute('data-open'):f.setAttribute('data-open','');b.setAttribute('aria-expanded',!o)})});
+
+  /* quiz */
+  var Q=[{q:'O que você quer cuidar primeiro?',o:['Limpeza e viço da pele','Acne e manchas','Corpo: drenagem e modeladora','Sobrancelhas e micropigmentação']},
+         {q:'Você já faz algum cuidado com a pele?',o:['Nunca fiz','Faço de vez em quando','Faço com frequência']},
+         {q:'Quando gostaria de começar?',o:['Nas próximas semanas','No próximo mês','Só quero entender melhor']}];
+  var i=0,ans=[],body=document.getElementById('qbody'),opts=document.getElementById('qopts'),nx=document.getElementById('qnext'),bk=document.getElementById('qback'),dots=document.querySelectorAll('.steps-dots i');
+  function paint(){
+    document.getElementById('qq').textContent=Q[i].q;
+    document.getElementById('qstep').textContent='Pergunta '+(i+1)+' de 3';
+    document.getElementById('qlabel').textContent=i<2?'Continuar':'Enviar no WhatsApp';
+    dots.forEach(function(d,k){d.classList.toggle('on',k<=i)});
+    bk.hidden=i===0;
+    opts.innerHTML='';
+    Q[i].o.forEach(function(t){var x=document.createElement('button');x.type='button';x.className='opt';x.setAttribute('role','radio');x.setAttribute('aria-checked',ans[i]===t?'true':'false');x.innerHTML='<span class="dot"></span>'+t;
+      x.onclick=function(){opts.querySelectorAll('.opt').forEach(function(z){z.setAttribute('aria-checked','false')});x.setAttribute('aria-checked','true');ans[i]=t;nx.disabled=false};opts.appendChild(x)});
+    nx.disabled=!ans[i];
+  }
+  function go(d){body.classList.add('swap');setTimeout(function(){i+=d;paint();body.classList.remove('swap')},reduce?0:200)}
+  nx.addEventListener('click',function(){
+    if(!ans[i])return;
+    if(i<2){go(1);return}
+    var msg='Olá! Vim pelo site. Quero cuidar de: '+ans[0]+'. Cuidados hoje: '+ans[1]+'. Quero começar: '+ans[2]+'. Gostaria de agendar uma avaliação.';
+    window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');
+  });
+  bk.addEventListener('click',function(){if(i>0)go(-1)});
+  paint();
+})();
+</script>
+</body>
+</html>

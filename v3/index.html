@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Spazio Giovanini · Estética facial e corporal no Recreio</title>
+<meta name="description" content="Estética facial e corporal com a Dra. Cristina Giovanini, biomédica esteta, no Recreio dos Bandeirantes. Avaliação antes de cada tratamento.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232A2320'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-style='italic' font-size='20' fill='%23D9C3A0' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* Prévia de proposta. Sistema de referência: direção "editorial clássico". Foto real enviada pela clínica. */
+:root{
+  --ivory:#F5F0EA; --paper:#FBF8F4; --sand:#EDE4D8;
+  --ink:#2A2320; --ink-2:#3A312C; --text:#5A4E47; --muted:#6F625A;
+  --gold:#9C7A4E; --gold-ink:#7E5F38; --champ:#D9C3A0;
+  --line:rgba(42,35,32,.14); --line-d:rgba(245,240,234,.16);
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:"Jost",system-ui,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --max:1520px; --gut:clamp(24px,6vw,200px);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{font-family:var(--sans);font-weight:300;font-size:18px;line-height:1.65;color:var(--text);background:var(--ivory);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img{display:block;max-width:100%}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:16px;top:-60px;background:var(--ink);color:var(--ivory);padding:12px 16px;z-index:100}.skip:focus{top:16px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+
+/* tipografia */
+.eyebrow{font-family:var(--sans);font-size:12px;line-height:16px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-ink);display:inline-flex;align-items:center;gap:16px}
+.eyebrow.rule::before{content:"";width:40px;height:1px;background:currentColor}
+.dark .eyebrow{color:var(--champ)}
+.h1,.h2,.h3{font-family:var(--serif);font-weight:400;color:var(--ink);letter-spacing:-.01em}
+.h1{font-size:clamp(44px,5.2vw,84px);line-height:1}
+.h2{font-size:clamp(40px,5vw,80px);line-height:1.02}
+.h3{font-size:clamp(28px,2.6vw,44px);line-height:1.1}
+em,.it{font-style:italic;color:var(--gold)}
+.dark .h1,.dark .h2,.dark .h3{color:var(--ivory)}.dark em{color:var(--champ)}
+.lead{font-size:clamp(17px,1.3vw,20px);line-height:1.65;color:var(--text);max-width:560px}
+.dark .lead,.dark p{color:rgba(245,240,234,.78)}
+.num{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--gold)}
+.dark .num{color:var(--champ)}
+
+/* botões: cantos retos (direção editorial clássica) */
+.btn{display:inline-flex;align-items:center;gap:14px;height:56px;padding:0 32px;background:var(--ink);color:var(--ivory);font-family:var(--sans);font-size:13px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;border:1px solid var(--ink);transition:background-color .3s var(--ease),color .3s var(--ease),transform .2s var(--ease)}
+.btn svg{width:16px;height:16px;transition:transform .3s var(--ease)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.light{background:var(--ivory);color:var(--ink);border-color:var(--ivory)}
+.btn.ghost-light{background:transparent;color:var(--ivory);border-color:rgba(245,240,234,.5)}
+.btn:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){
+  .btn:hover{background:var(--ink-2)}.btn:hover svg{transform:translateX(4px)}
+  .btn.ghost:hover{background:var(--ink);color:var(--ivory)}
+  .btn.light:hover{background:var(--champ);border-color:var(--champ)}
+  .btn.ghost-light:hover{background:var(--ivory);color:var(--ink)}
+}
+.btn[disabled]{opacity:.4;pointer-events:none}
+
+/* faixa de prévia + nav */
+.pbar{position:fixed;inset:0 0 auto 0;z-index:60;height:32px;display:flex;align-items:center;justify-content:center;background:var(--ink);color:rgba(245,240,234,.8);font-size:12px;letter-spacing:.06em}
+.pbar b{color:var(--ivory);font-weight:500;margin-right:6px}
+.nav{position:fixed;top:32px;left:0;right:0;z-index:50;transition:background-color .4s var(--ease),transform .4s var(--ease)}
+.nav .in{max-width:var(--max);margin:0 auto;padding:20px var(--gut);display:flex;align-items:center;justify-content:space-between;gap:32px}
+.nav.solid{background:rgba(245,240,234,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav.hide{transform:translateY(-120%)}
+.brand{display:flex;align-items:baseline;gap:14px;white-space:nowrap;color:var(--ink)}
+.brand .nm{font-family:var(--serif);font-style:italic;font-size:28px;line-height:1}
+.brand .sub{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.links{display:flex;gap:40px}
+.links a{font-size:12px;letter-spacing:.26em;text-transform:uppercase;font-weight:500;color:var(--ink);position:relative;padding:6px 0}
+.links a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--gold);transition:right .35s var(--ease)}
+@media (hover:hover){.links a:hover::after{right:0}}
+.nav .btn{height:44px;padding:0 24px;font-size:12px}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);align-items:center;justify-content:center;flex-direction:column;gap:6px}
+.burger span{width:18px;height:1px;background:var(--ink);transition:transform .3s var(--ease)}
+.menu{position:fixed;inset:0;z-index:45;background:var(--ivory);padding:150px var(--gut) 40px;display:flex;flex-direction:column;gap:8px;opacity:0;visibility:hidden;transition:opacity .35s var(--ease),visibility .35s}
+.menu a:not(.btn){font-family:var(--serif);font-size:40px;line-height:1.3;color:var(--ink)}
+.menu .btn{margin-top:32px;align-self:flex-start}
+body.mo .menu{opacity:1;visibility:visible}
+body.mo .burger span:first-child{transform:translateY(3.5px) rotate(45deg)}body.mo .burger span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;padding:128px 0 88px;overflow:hidden;background:var(--ivory)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:end;position:relative}
+.hero-copy{position:relative;z-index:3;padding-bottom:24px}
+.stat{display:block;margin-bottom:40px}
+.stat::before{content:"";display:block;width:32px;height:1px;background:var(--gold);margin-bottom:20px}
+.stat b{font-family:var(--serif);font-weight:400;font-size:44px;line-height:1;color:var(--ink);display:block}
+.stat b i{color:var(--gold)}
+.stat span{font-size:14px;color:var(--muted);display:block;margin-top:8px;max-width:260px;line-height:1.5}
+.hero .eyebrow{margin-bottom:28px}
+.hero .lead{margin:28px 0 40px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero-art{position:relative;height:min(640px,56vw);min-height:520px}
+.giant{position:absolute;top:0;right:-2vw;font-family:var(--serif);font-weight:400;font-size:clamp(120px,17vw,300px);line-height:.8;letter-spacing:-.03em;color:var(--ink);white-space:nowrap;z-index:1;pointer-events:none;user-select:none}
+.giant i{color:var(--gold)}
+.arch{position:absolute;z-index:2;left:4%;top:118px;width:min(400px,60%);aspect-ratio:840/981;border-radius:999px 999px 0 0;overflow:hidden;background:var(--sand)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.cap{position:absolute;z-index:3;right:0;bottom:48px;text-align:right}
+.cap::before{content:"";display:block;width:32px;height:1px;background:var(--gold);margin:0 0 16px auto}
+.cap b{display:block;font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.05;color:var(--ink)}
+.cap span{font-size:13px;color:var(--muted);letter-spacing:.04em}
+
+/* seções */
+.sec{padding:clamp(104px,12vw,200px) 0}
+.dark{background:var(--ink);color:var(--ivory)}
+.sand{background:var(--sand)}
+.split{display:grid;grid-template-columns:7fr 1fr 4fr;align-items:end;gap:0}
+.split>.r{grid-column:3}
+.split .eyebrow{margin-bottom:32px}
+.sign{font-family:var(--serif);font-style:italic;font-size:34px;color:var(--ink);margin-top:32px;display:block}
+.reg{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);font-weight:500}
+
+/* quiz */
+.qgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(48px,7vw,120px);align-items:center}
+.qbox{border:1px solid var(--line-d);padding:clamp(28px,3.5vw,56px)}
+.qstep{display:flex;align-items:baseline;gap:16px;margin-bottom:24px}
+.qstep .t{font-size:12px;letter-spacing:.26em;text-transform:uppercase;font-weight:500;color:rgba(245,240,234,.8)}
+.opts{display:flex;flex-wrap:wrap;gap:12px}
+.opt{min-height:56px;padding:0 24px;border:1px solid rgba(245,240,234,.3);font-family:var(--serif);font-size:26px;line-height:1;color:var(--ivory);transition:background-color .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease),transform .2s var(--ease)}
+.opt.sm{font-family:var(--sans);font-size:15px;font-weight:400;min-height:48px;padding:0 20px}
+.opt[aria-pressed="true"]{background:var(--ivory);color:var(--ink);border-color:var(--ivory)}
+.opt:active{transform:scale(.97)}
+@media (hover:hover){.opt:hover{border-color:var(--champ)}}
+.q2{margin-top:36px;transition:opacity .3s var(--ease)}
+.q2[hidden]{display:none}
+.qres{margin-top:36px;padding-top:28px;border-top:1px solid var(--line-d);min-height:150px}
+.qres .ph{font-family:var(--serif);font-style:italic;font-size:24px;color:rgba(245,240,234,.55)}
+.qres .sug{font-family:var(--serif);font-size:32px;line-height:1.15;color:var(--ivory)}
+.qres .sug em{color:var(--champ)}
+.qres small{display:block;font-size:13px;color:rgba(245,240,234,.6);margin:10px 0 24px}
+
+/* tratamentos: linhas numeradas */
+.rows{margin-top:80px;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:80px 1.1fr 1fr 56px;gap:32px;align-items:center;padding:36px 0;border-bottom:1px solid var(--line);position:relative;transition:background-color .4s var(--ease)}
+.row::before{content:"";position:absolute;inset:0 -24px;background:linear-gradient(90deg,rgba(237,228,216,0),rgba(237,228,216,.9) 30%,rgba(237,228,216,0));opacity:0;transition:opacity .4s var(--ease);z-index:-1}
+.row h3{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3vw,48px);line-height:1.05;color:var(--ink)}
+.row p{font-size:16px;color:var(--text);max-width:480px}
+.row .go{width:56px;height:56px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--ink);transition:background-color .3s var(--ease),color .3s var(--ease),transform .3s var(--ease)}
+.row .go svg{width:18px;height:18px}
+@media (hover:hover){.row:hover::before{opacity:1}.row:hover .go{background:var(--ink);color:var(--ivory);transform:translateX(4px)}}
+.note{font-size:14px;color:var(--muted);margin-top:28px}
+
+/* método */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:40px;margin-top:88px}
+.step{border-top:1px solid var(--line);padding-top:28px}
+.step .num{display:block;margin-bottom:20px}
+.step h3{font-family:var(--serif);font-weight:400;font-size:32px;line-height:1.1;color:var(--ink);margin-bottom:14px}
+.step p{font-size:16px}
+
+/* avaliações reais */
+.revs{display:grid;grid-template-columns:4fr 8fr;gap:clamp(48px,6vw,120px);align-items:start}
+.score b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(96px,11vw,168px);line-height:.85;color:var(--ivory)}
+.score .stars{display:flex;gap:4px;color:var(--champ);margin:20px 0 12px}
+.score .stars svg{width:18px;height:18px}
+.score span{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:rgba(245,240,234,.7)}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.quotes blockquote{padding:32px 32px 32px 0;border-top:1px solid var(--line-d)}
+.quotes blockquote:nth-child(2n){padding-left:32px;border-left:1px solid var(--line-d)}
+.quotes p{font-family:var(--serif);font-style:italic;font-size:clamp(22px,1.8vw,28px);line-height:1.3;color:var(--ivory)}
+.quotes cite{display:block;margin-top:16px;font-style:normal;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:rgba(245,240,234,.55)}
+.revlink{display:inline-flex;align-items:center;gap:10px;margin-top:40px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:500;color:var(--champ);border-bottom:1px solid currentColor;padding-bottom:6px}
+
+/* sobre */
+.about{display:grid;grid-template-columns:5fr 1fr 6fr;align-items:center}
+.about .txt{grid-column:3}
+.pic{position:relative}
+.pic img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.pic .tag{position:absolute;left:-24px;bottom:40px;background:var(--paper);padding:20px 24px;box-shadow:0 24px 48px -24px rgba(42,35,32,.25)}
+.pic .tag b{display:block;font-family:var(--serif);font-weight:400;font-size:26px;color:var(--ink);line-height:1.1}
+.pic .tag span{font-size:13px;color:var(--muted)}
+.about .h2{margin:28px 0 36px}
+.about p+p{margin-top:20px}
+.quote{margin:44px 0;padding-left:28px;border-left:1px solid var(--gold);font-family:var(--serif);font-style:italic;font-size:clamp(24px,2vw,32px);line-height:1.3;color:var(--ink)}
+.spec{border-top:1px solid var(--line);margin-top:44px}
+.spec div{display:grid;grid-template-columns:160px 1fr;gap:24px;padding:16px 0;border-bottom:1px solid var(--line);font-size:16px;color:var(--ink)}
+.spec dt{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);font-weight:500;padding-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.chips span{height:36px;display:inline-flex;align-items:center;padding:0 16px;border:1px solid var(--line);font-size:13px;color:var(--ink)}
+
+/* final */
+.final{text-align:center}
+.final .eyebrow{justify-content:center}
+.final .eyebrow::before,.final .eyebrow::after{content:"";width:40px;height:1px;background:currentColor}
+.final .h2{font-size:clamp(52px,7.5vw,132px);margin:32px auto 28px;max-width:1100px}
+.final .addr{font-family:var(--serif);font-style:italic;font-size:clamp(20px,1.6vw,26px);color:var(--text)}
+.final .ctas{justify-content:center;margin-top:48px}
+footer{background:var(--ink);color:rgba(245,240,234,.7);font-size:13px;letter-spacing:.06em}
+footer .in{max-width:var(--max);margin:0 auto;padding:28px var(--gut);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.wa{position:fixed;right:24px;bottom:24px;z-index:40;width:60px;height:60px;border-radius:50%;background:var(--ink);color:var(--ivory);display:flex;align-items:center;justify-content:center;box-shadow:0 16px 32px -12px rgba(42,35,32,.5);transition:transform .25s var(--ease)}
+.wa svg{width:26px;height:26px}.wa:active{transform:scale(.95)}
+
+/* revelações */
+.js .rv{opacity:0;transform:translateY(24px)}
+.js .split-w .w{display:inline-block;opacity:0;transform:translateY(.4em)}
+.js .giant,.js .arch,.js .cap,.js .hero-copy>*{opacity:0}
+
+/* responsivo */
+@media (max-width:1100px){
+  .links{display:none}.burger{display:flex}.nav .btn{display:none}
+  .hero{padding:140px 0 80px}
+  .hero-grid{grid-template-columns:1fr;gap:56px}
+  .hero-art{height:auto;min-height:0;padding-top:16vw}
+  .giant{position:absolute;top:0;left:-1vw;right:auto;font-size:30vw}
+  .arch{position:relative;right:auto;left:auto;top:auto;margin:0 auto;width:min(420px,78%)}
+  .cap{display:none}
+  .stat{margin-bottom:32px}.stat b{font-size:34px}
+  .hero-art{order:-1}.hero{padding-top:112px}.hero-grid{gap:40px}
+  .split,.about,.qgrid,.revs{grid-template-columns:1fr;gap:40px}
+  .split>.r,.about .txt{grid-column:auto}
+  .steps{grid-template-columns:1fr 1fr;gap:40px 24px}
+  .row{grid-template-columns:44px 1fr 48px;gap:8px 16px;padding:28px 0}
+  .row p{grid-column:2/3;grid-row:2}.row .go{grid-column:3;grid-row:1/3;width:48px;height:48px}
+  .pic .tag{left:16px}
+  .quotes{grid-template-columns:1fr}.quotes blockquote:nth-child(2n){padding-left:0;border-left:0}
+}
+@media (max-width:600px){
+  .steps{grid-template-columns:1fr}
+  .spec div{grid-template-columns:1fr;gap:4px}
+  .ctas .btn{width:100%;justify-content:center}
+  .pbar{font-size:11px}
+  .brand .sub{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition-duration:.01ms!important;animation:none!important}
+  .js .rv,.js .split-w .w,.js .giant,.js .arch,.js .cap,.js .hero-copy>*{opacity:1!important;transform:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="pbar"><b>Prévia de proposta</b> · site ainda não publicado</div>
+
+<nav class="nav" id="nav" aria-label="Principal"><div class="in">
+  <a href="#topo" class="brand"><span class="nm">Spazio</span><span class="sub">Giovanini · Recreio</span></a>
+  <div class="links"><a href="#comecar">Por onde começar</a><a href="#tratamentos">Tratamentos</a><a href="#cristina">Cristina</a><a href="#visite">Visite</a></div>
+  <a class="btn" data-wa="Olá! Vim pelo site e gostaria de agendar uma avaliação." href="#" target="_blank" rel="noopener">Agendar</a>
+  <button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</div></nav>
+<div class="menu" id="menu">
+  <a href="#comecar">Por onde começar</a><a href="#tratamentos">Tratamentos</a><a href="#cristina">Cristina</a><a href="#visite">Visite</a>
+  <a class="btn" data-wa="Olá! Vim pelo site e gostaria de agendar uma avaliação." href="#" target="_blank" rel="noopener">Agendar avaliação <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+</div>
+
+<main id="conteudo">
+<header class="hero" id="topo">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="stat"><b><i>5,0</i> no Google</b><span>174 avaliações de clientes do Spazio Giovanini</span></span>
+      <span class="eyebrow">Estética facial e corporal · Recreio/RJ</span>
+      <h1 class="h1 split-w">Sua pele cuidada<br><em>sem pressa.</em></h1>
+      <p class="lead">Com a Dra. Cristina Giovanini, biomédica esteta, cada tratamento começa por uma avaliação da sua pele, e cada etapa é explicada antes de começar.</p>
+      <div class="ctas">
+        <a class="btn" data-wa="Olá! Vim pelo site e gostaria de agendar uma avaliação." href="#" target="_blank" rel="noopener">Agendar avaliação <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+        <a class="btn ghost" href="#comecar">Por onde começar</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="giant" aria-hidden="true">Spa<i>z</i>io</div>
+      <div class="arch"><img src="img/cristina-hero.webp" width="840" height="981" alt="Dra. Cristina Giovanini sentada em sua sala no Spazio Giovanini" fetchpriority="high"></div>
+      <div class="cap"><b>Dra. Cristina<br><em>Giovanini</em></b><span>Biomédica esteta</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="sec" aria-labelledby="mf">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow rule rv">O jeito Spazio</span>
+      <h2 class="h2 split-w" id="mf">Aqui <em>ninguém</em> tem pressa.</h2>
+    </div>
+    <div class="r rv">
+      <p class="lead">Cada pele é avaliada antes, cada etapa é explicada, e você sai sabendo como cuidar de si em casa entre uma sessão e outra.</p>
+      <span class="sign">Cristina</span>
+      <span class="reg">Biomédica esteta · [registro profissional]</span>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="comecar" aria-labelledby="qt">
+  <div class="wrap qgrid">
+    <div>
+      <span class="eyebrow rule rv">Por onde começar</span>
+      <h2 class="h2 split-w" id="qt" style="margin-top:32px">Todo cuidado começa com <em>uma escolha.</em></h2>
+      <p class="lead rv" style="margin-top:32px">Responda duas perguntas rápidas e veja por onde começar no Spazio. Sem compromisso.</p>
+    </div>
+    <div class="qbox rv">
+      <div class="qstep"><span class="num">01</span><span class="t" id="q1t">O que você quer cuidar?</span></div>
+      <div class="opts" id="q1" role="group" aria-labelledby="q1t"></div>
+      <div class="q2" id="q2w" hidden>
+        <div class="qstep"><span class="num">02</span><span class="t" id="q2t">O que mais te incomoda?</span></div>
+        <div class="opts" id="q2" role="group" aria-labelledby="q2t"></div>
+      </div>
+      <div class="qres" id="qres" aria-live="polite"><p class="ph">Sua sugestão aparece aqui.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="tratamentos" aria-labelledby="tt">
+  <div class="wrap">
+    <div class="split">
+      <div><span class="eyebrow rule rv">Tratamentos</span><h2 class="h2 split-w" id="tt">Rosto e corpo, <em>no mesmo espaço.</em></h2></div>
+      <p class="r lead rv">Seis frentes de cuidado, todas com avaliação antes. Toque em um tratamento para perguntar pelo WhatsApp.</p>
+    </div>
+    <div class="rows" id="rows"></div>
+    <p class="note rv">A indicação de qualquer tratamento depende de avaliação individual.</p>
+  </div>
+</section>
+
+<section class="sec sand" id="metodo" aria-labelledby="mt">
+  <div class="wrap">
+    <span class="eyebrow rule rv">Como funciona</span>
+    <h2 class="h2 split-w" id="mt" style="margin-top:32px;max-width:900px">Da primeira mensagem aos <em>cuidados em casa.</em></h2>
+    <div class="steps">
+      <article class="step rv"><span class="num">01</span><h3>Agendamento</h3><p>Você marca pelo WhatsApp e responde uma anamnese sobre o seu histórico antes da primeira sessão.</p></article>
+      <article class="step rv"><span class="num">02</span><h3>Avaliação da pele</h3><p>A Dra. Cristina analisa a sua pele e define o protocolo para o seu caso, sem pacote pronto.</p></article>
+      <article class="step rv"><span class="num">03</span><h3>Sessão explicada</h3><p>Cada passo é explicado antes de acontecer, no seu ritmo.</p></article>
+      <article class="step rv"><span class="num">04</span><h3>Cuidados em casa</h3><p>Você sai com as orientações para manter o cuidado entre as sessões.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" aria-labelledby="rt">
+  <div class="wrap revs">
+    <div class="score rv">
+      <span class="eyebrow rule">Avaliações no Google</span>
+      <b style="margin-top:40px" aria-hidden="true">5,0</b>
+      <div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg></div>
+      <span>174 avaliações de clientes</span>
+      <h2 class="sr" id="rt">Nota 5,0 no Google, com 174 avaliações</h2>
+    </div>
+    <div>
+      <div class="quotes">
+        <blockquote class="rv"><p>“Fui fazer uma limpeza de pele, mas saí de lá com uma sessão de relaxamento.”</p><cite>Avaliação no Google</cite></blockquote>
+        <blockquote class="rv"><p>“Ela olha para a pele de forma individual, explica cada procedimento com muita clareza.”</p><cite>Avaliação no Google</cite></blockquote>
+        <blockquote class="rv"><p>“A massagem modeladora e a drenagem são incríveis.”</p><cite>Avaliação no Google</cite></blockquote>
+        <blockquote class="rv"><p>“Já sou cliente desde 2018. Sempre muito bem atendida e com muito carinho.”</p><cite>Avaliação no Google</cite></blockquote>
+      </div>
+      <a class="revlink rv" href="https://www.google.com/maps/search/?api=1&amp;query=Spazio+Giovanini+Recreio+dos+Bandeirantes" target="_blank" rel="noopener">Ler todas no Google →</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="cristina" aria-labelledby="ct">
+  <div class="wrap about">
+    <div class="pic rv">
+      <img src="img/cristina-retrato.webp" width="660" height="880" alt="Retrato da Dra. Cristina Giovanini" loading="lazy">
+      <div class="tag"><b>Recreio · RJ</b><span>One Offices, bloco B, sala 408</span></div>
+    </div>
+    <div class="txt">
+      <span class="eyebrow rule rv">Quem cuida de você</span>
+      <h2 class="h2 split-w" id="ct">Prazer, <em>Cristina.</em></h2>
+      <p class="lead rv">Sou biomédica esteta e estou à frente do Spazio Giovanini, no Recreio. Aqui, cada pele recebe um olhar individual.</p>
+      <p class="lead rv">Explico cada etapa do tratamento antes de começar e oriento os cuidados para você manter em casa.</p>
+      <dl class="spec rv">
+        <div><dt>Formação</dt><dd>Biomedicina estética</dd></div>
+        <div><dt>Registro</dt><dd>[registro profissional]</dd></div>
+        <div><dt>Atendimento</dt><dd>Recreio dos Bandeirantes · RJ</dd></div>
+      </dl>
+      <div class="chips rv"><span>Empresa de empreendedoras</span><span>Espaço acolhedor LGBTQ+</span><span>Ambiente climatizado</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sand final" id="visite" aria-labelledby="ft">
+  <div class="wrap">
+    <span class="eyebrow rv">Visite o Spazio</span>
+    <h2 class="h2 split-w" id="ft">Sua pele merece <em>esse momento.</em></h2>
+    <p class="addr rv">Av. das Américas, 18.000, bloco B, sala 408 · One Offices · Recreio</p>
+    <div class="ctas rv">
+      <a class="btn" data-wa="Olá! Vim pelo site e gostaria de agendar uma avaliação." href="#" target="_blank" rel="noopener">Agendar avaliação <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
+      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Spazio+Giovanini+Recreio+dos+Bandeirantes" target="_blank" rel="noopener">Como chegar</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="in">
+  <span>Spazio Giovanini · Estética facial e corporal · Recreio dos Bandeirantes/RJ</span>
+  <span>Responsável técnica: Dra. Cristina Giovanini · [registro profissional]</span>
+</div></footer>
+
+<a class="wa" data-wa="Olá! Vim pelo site e gostaria de agendar uma avaliação." href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21a9 9 0 1 0-7.8-4.5L3 21l4.6-1.2A9 9 0 0 0 12 21Z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01" stroke-linecap="round" stroke-width="2"/></svg></a>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script>
+(function(){
+  var NUM='5521970437215';
+  function wa(t){return 'https://wa.me/'+NUM+'?text='+encodeURIComponent(t)}
+  document.querySelectorAll('[data-wa]').forEach(function(a){a.href=wa(a.dataset.wa)});
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches, hasG=!!window.gsap;
+  var arrow='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>';
+
+  /* tratamentos */
+  var T=[['Limpeza de pele','Higienização profunda com protocolo definido para o seu tipo de pele.'],
+    ['Estética facial','Tratamentos para acne, manchas e textura, incluindo jato de plasma.'],
+    ['Estética corporal','Massagem modeladora e drenagem, com atendimento no corpo todo.'],
+    ['Micropigmentação','Sobrancelhas fio a fio e despigmentação.'],
+    ['Depilação a laser','Sessões planejadas de acordo com a área e o tipo de pele.'],
+    ['Remoção de tatuagem','Também para quem quer refazer uma micropigmentação antiga.']];
+  document.getElementById('rows').innerHTML=T.map(function(t,i){
+    return '<a class="row rv" target="_blank" rel="noopener" href="'+wa('Olá! Vim pelo site e quero saber mais sobre '+t[0].toLowerCase()+'.')+'"><span class="num">0'+(i+1)+'</span><h3>'+t[0]+'</h3><p>'+t[1]+'</p><span class="go" aria-hidden="true">'+arrow+'</span><span class="sr">Perguntar no WhatsApp</span></a>'}).join('');
+
+  /* quiz: por onde começar */
+  var Q={'Rosto':{'Cravos e oleosidade':'Limpeza de pele','Acne':'Estética facial para acne','Manchas':'Estética facial para manchas','Textura e poros':'Estética facial'},
+         'Corpo':{'Inchaço e retenção':'Drenagem','Contorno':'Massagem modeladora','Pelos':'Depilação a laser'},
+         'Sobrancelhas':{'Quero fio a fio':'Micropigmentação de sobrancelhas','Quero remover ou refazer':'Despigmentação'},
+         'Tatuagem':{'Quero remover':'Remoção de tatuagem','Quero clarear para refazer':'Remoção de tatuagem'}};
+  var a1=null,a2=null,q1=document.getElementById('q1'),q2=document.getElementById('q2'),q2w=document.getElementById('q2w'),res=document.getElementById('qres');
+  function btns(el,list,cls,cur,fn){el.innerHTML='';list.forEach(function(t){var b=document.createElement('button');b.type='button';b.className='opt'+(cls?' '+cls:'');b.textContent=t;b.setAttribute('aria-pressed',t===cur?'true':'false');b.onclick=function(){fn(t)};el.appendChild(b)})}
+  function paint(){
+    btns(q1,Object.keys(Q),'',a1,function(t){a1=t;a2=null;paint()});
+    if(a1){q2w.hidden=false;btns(q2,Object.keys(Q[a1]),'sm',a2,function(t){a2=t;paint()})}
+    if(a1&&a2){var s=Q[a1][a2];
+      res.innerHTML='<p class="sug">Para começar: <em>avaliação</em> + '+s.toLowerCase()+'.</p><small>A indicação final é feita pela Dra. Cristina na avaliação.</small><a class="btn light" target="_blank" rel="noopener" href="'+wa('Olá! Vim pelo site. Quero cuidar de: '+a1+' ('+a2+'). Sugestão do site: '+s+'. Gostaria de agendar uma avaliação.')+'">Agendar pelo WhatsApp '+arrow+'</a>';
+    } else res.innerHTML='<p class="ph">Sua sugestão aparece aqui.</p>';
+  }
+  paint();
+
+  /* palavras dos títulos */
+  document.querySelectorAll('.split-w').forEach(function(h){
+    h.setAttribute('aria-label',h.textContent.replace(/\s+/g,' ').trim());
+    (function walk(n){Array.from(n.childNodes).forEach(function(c){
+      if(c.nodeType===3){var f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(function(p){if(!p)return;if(/^\s+$/.test(p)){f.appendChild(document.createTextNode(p))}else{var s=document.createElement('span');s.className='w';s.setAttribute('aria-hidden','true');s.textContent=p;f.appendChild(s)}});c.replaceWith(f)}
+      else if(c.nodeType===1)walk(c)})})(h);
+  });
+
+  /* nav */
+  var nav=document.getElementById('nav'),lastY=0;
+  addEventListener('scroll',function(){var y=scrollY;nav.classList.toggle('solid',y>40);if(!document.body.classList.contains('mo'))nav.classList.toggle('hide',y>lastY&&y>500);lastY=y},{passive:true});
+  var burger=document.querySelector('.burger'),lenis=null;
+  function closeMenu(){document.body.classList.remove('mo');burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Abrir menu');if(lenis)lenis.start()}
+  burger.addEventListener('click',function(){var o=document.body.classList.toggle('mo');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Fechar menu':'Abrir menu');if(lenis){o?lenis.stop():lenis.start()}});
+  document.querySelectorAll('.menu a').forEach(function(a){a.addEventListener('click',closeMenu)});
+  addEventListener('keydown',function(e){if(e.key==='Escape')closeMenu()});
+
+  if(!hasG||reduce){document.documentElement.classList.remove('js');return}
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){lenis=new Lenis({duration:1.15,easing:function(t){return 1-Math.pow(1-t,4)}});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(function(t){lenis.raf(t*1000)});gsap.ticker.lagSmoothing(0);
+    document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href');if(id.length<2)return;var t=document.querySelector(id);if(!t)return;e.preventDefault();closeMenu();lenis.scrollTo(t,{offset:-80})})})}
+  var E='expo.out';
+  var tl=gsap.timeline({defaults:{ease:E}});
+  tl.fromTo('.giant',{opacity:0,y:60},{opacity:1,y:0,duration:1.6})
+    .fromTo('.arch',{opacity:0,y:80,clipPath:'inset(30% 0 0 0)'},{opacity:1,y:0,clipPath:'inset(0% 0 0 0)',duration:1.5},'-=1.2')
+    .fromTo('.hero-copy>*',{opacity:0,y:24},{opacity:1,y:0,duration:1,stagger:.08},'-=1.2')
+    .to('.hero .h1 .w',{opacity:1,y:0,duration:1.1,stagger:.06},'-=1')
+    .fromTo('.cap',{opacity:0,y:16},{opacity:1,y:0,duration:.9},'-=.8');
+  document.querySelectorAll('.sec .split-w').forEach(function(h){gsap.to(h.querySelectorAll('.w'),{opacity:1,y:0,duration:1,ease:E,stagger:.05,scrollTrigger:{trigger:h,start:'top 85%',once:true}})});
+  ScrollTrigger.batch('.rv',{start:'top 90%',once:true,onEnter:function(b){gsap.to(b,{opacity:1,y:0,duration:.9,ease:E,stagger:.08})}});
+  gsap.to('.giant',{yPercent:-12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  addEventListener('load',function(){ScrollTrigger.refresh()});
+})();
+</script>
+</body>
+</html>
